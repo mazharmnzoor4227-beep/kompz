@@ -1,0 +1,160 @@
+{
+  "header": {
+    "components": "Components",
+    "blocks": "Blocks",
+    "agents": "Agents",
+    "charts": "Charts",
+    "casino": "Casino",
+    "micro-interactions": "Interactions",
+    "sounds": "Sounds",
+    "icons": "Icons",
+    "playground": "Playground",
+    "themes": "Themes",
+    "sponsors": "Sponsors",
+    "starOnGithub": "Instagram",
+    "starOnGithubCount": "Instagram",
+    "getPro": "Premium",
+    "reactNative": "React Native",
+    "resources": "Resources",
+    "motionGuides": "Motion guides",
+    "howToGuides": "How-to guides",
+    "changelog": "Changelog",
+    "blog": "Blog",
+    "menuCount": "{count} components",
+    "menu": {
+      "components": "Buttons, menus, inputs and overlays",
+      "blocks": "Composed widgets and full flows",
+      "agents": "Chat, reasoning and prompt input",
+      "casino": "Crash, plinko and other games",
+      "playground": "Tune motion and copy the code",
+      "themes": "Pick colors and copy the tokens",
+      "motionGuides": "Timing, easing and reduced motion",
+      "howToGuides": "Recipes for common animated UI",
+      "changelog": "New components and fixes",
+      "blog": "Notes on motion and interfaces",
+      "sponsors": "Back Kompz and get featured"
+    }
+  },
+  "sound": {
+    "label": "Mute sounds",
+    "mute": "Mute sounds",
+    "unmute": "Turn sounds on"
+  },
+  "mobileNav": {
+    "open": "Open navigation",
+    "close": "Close navigation",
+    "title": "Menu"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "dock": {
+    "email": "Email"
+  },
+  "docsPages": {
+    "aiAgents": "AI Agents",
+    "agentGuide": "Agent Guide",
+    "motionGuides": "Motion Guides",
+    "themeSetup": "Theme setup",
+    "nativeSetup": "React Native Setup",
+    "nativeComponents": "React Native components",
+    "changelog": "Changelog",
+    "forCodingAgents": "For coding agents",
+    "theming": "Theming",
+    "motionPatterns": "Motion patterns"
+  },
+  "sidebar": {
+    "intro": "Intro",
+    "home": "Home",
+    "guides": "Guides",
+    "overview": "Overview",
+    "setup": "Setup",
+    "all": "All",
+    "filterByCategory": "Filter navigation by category",
+    "componentCategories": "Component categories",
+    "browseComponents": "Browse components",
+    "browseNative": "Browse React Native components",
+    "siteNavigation": "Site navigation",
+    "resources": "Sponsors and resources",
+    "nativeGroups": {
+      "AI agents": "AI agents",
+      "Actions": "Actions",
+      "Forms": "Forms",
+      "Motion": "Motion",
+      "Navigation and lists": "Navigation and lists"
+    }
+  },
+  "search": {
+    "label": "Search components",
+    "trigger": "Search",
+    "placeholder": "Search components…",
+    "empty": "No results found.",
+    "pages": "Pages"
+  },
+  "footer": {
+    "description": "Animated components for React, Next.js and React Native. Copy the source or install with a CLI.",
+    "createdBy": "Created by <link>Mazhar</link>",
+    "columns": {
+      "library": "Library",
+      "learn": "Learn",
+      "agents": "For agents",
+      "kompz": "Kompz"
+    },
+    "about": "About",
+    "agentGuide": "Agent guide",
+    "mcpServer": "MCP server",
+    "contact": "Contact",
+    "email": "Email",
+    "sponsor": "Sponsor",
+    "brand": "Brand",
+    "githubWeb": "Instagram",
+    "githubNative": "Instagram",
+    "compare": "Compare",
+    "blog": "Blog",
+    "alsoByUs": "Also by us",
+    "legal": "Legal",
+    "copyright": "© {year} Kompz",
+    "privacy": "Privacy",
+    "terms": "Terms of service",
+    "refunds": "Refunds",
+    "docsTagline": "Motion components and agent UI for React",
+    "label": "Footer",
+    "keysHint": "Press a key, or type k o m p z",
+    "keysHintTouch": "Tap a key"
+  },
+  "proPopup": {
+    "title": "Enjoying Kompz so far?",
+    "body": "Go further with Pro: 366+ premium blocks, full landing templates and 70+ mobile screens.",
+    "badge": "Kompz Premium",
+    "saleBadge": "{percent}% off",
+    "cta": "Get Pro",
+    "lifetime": "lifetime",
+    "saleEnds": "until {end}",
+    "close": "Close",
+    "opensInNewTab": "(opens in a new tab)"
+  },
+  "iconsLaunch": {
+    "badge": "New",
+    "title": "Kompz Icons is live",
+    "body": "2,349 React icons in 9 styles: metallic glass, clay, stickers, dither, blueprint and more. Copy one, or install it with the CLI.",
+    "note": "Free to start. Included in Pro Lifetime.",
+    "cta": "Explore icons",
+    "close": "Close",
+    "opensInNewTab": "(opens in a new tab)"
+  },
+  "saleStrip": {
+    "label": "Kompz Premium Christmas sale",
+    "announcement": "<strong>Christmas sale: {percent}% off <more>Kompz </more>Pro</strong><more> · ends in <timer>0</timer></more>",
+    "cta": "Get {percent}% off",
+    "units": { "d": "d", "h": "h", "m": "m", "s": "s" }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist.",
+    "homeLabel": "Back home",
+    "browseLabel": "Browse components"
+  }
+}

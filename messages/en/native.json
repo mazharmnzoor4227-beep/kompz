@@ -1,0 +1,98 @@
+{
+  "index": {
+    "metaTitle": "Animated React Native Components",
+    "metaDescription": "Free, open-source animated components for React Native and Expo, built for touch with Reanimated, Gesture Handler and Uniwind. Copy the source or install with npx kompz-native.",
+    "new": "New",
+    "heading": "Animated React Native components",
+    "intro": "Built for touch with Reanimated, Gesture Handler and Uniwind. Copy the source into your Expo or React Native app.",
+    "setup": "New here? <link>Set up your app</link> once, then add any component with the CLI."
+  },
+  "component": {
+    "metaTitle": "{name} · Animated React Native component",
+    "metaDescription": "{description} An animated, accessible React Native component for Expo and bare apps, built with Reanimated.",
+    "ogAlt": "{name} for React Native",
+    "documentation": "Documentation",
+    "webTitle": "Also on the web.",
+    "webDescription": "The React version of {name}, built with Motion and Tailwind CSS."
+  },
+  "panel": {
+    "preview": "Preview",
+    "install": "Install",
+    "source": "Follow on Instagram",
+    "worksIn": "It works in Expo and in bare React Native. New to Kompz Native? <link>Set up your app first</link>.",
+    "cli": "Copies the component and the shared files it needs into <code>src/</code>, adds the theme tokens if they're missing, and installs its libraries. Files you've changed are kept.",
+    "manualIntro": "Keep the folder layout, since the component imports the shared files by relative path.",
+    "stepLibraries": "Install the libraries",
+    "gestureRoot": "Wrap your app in <code>GestureHandlerRootView</code> if it isn't already.",
+    "stepTheme": "Add the theme tokens",
+    "themeBody": "Once per app. Import it from the CSS file Uniwind reads, after Tailwind and Uniwind, and change the values to match your brand.",
+    "stepShared": "Copy the shared files",
+    "stepComponent": "Copy the component"
+  },
+  "preview": {
+    "videoLabel": "{name} running on iOS",
+    "play": "Play",
+    "pause": "Pause",
+    "replay": "Replay"
+  },
+  "platform": {
+    "label": "Platform",
+    "web": "Web"
+  },
+  "changelog": {
+    "title": "Changelog",
+    "heading": "What's new in Kompz",
+    "description": "Every Kompz release by date: new animated React and React Native components, improvements, and accessibility and motion fixes.",
+    "rss": "RSS feed",
+    "new": "New",
+    "improved": "Improved",
+    "fixed": "Fixed",
+    "view": "View {name}",
+    "learnMore": "Learn more",
+    "all": "All",
+    "filterLabel": "Filter changes by type"
+  },
+  "seoIndex": {
+    "guides": {
+      "title": "React Animation Guides",
+      "description": "Guides for building animated React interfaces: tabs, sidebars, AI chat, counters, shaders and reduced motion, with Kompz components.",
+      "heading": "Guides",
+      "intro": "How to build common animated React interfaces, step by step, with Kompz components."
+    },
+    "alternatives": {
+      "title": "Compare Kompz with Other React Animation Libraries",
+      "description": "How Kompz compares with Magic UI, Aceternity UI, Motion Primitives, React Bits, Animata and shadcn/ui: license, price, install and use.",
+      "heading": "Compare",
+      "intro": "How Kompz compares with other animated React component libraries, and when each one is the better pick."
+    }
+  },
+  "article": {
+    "guide": "Guide",
+    "comparison": "Comparison",
+    "versus": "Kompz vs {competitor}",
+    "feature": "Feature",
+    "officialSite": "{competitor} official site",
+    "components": "Components in this guide",
+    "faq": "FAQ",
+    "updated": "Updated <time></time>",
+    "browse": "Browse free components",
+    "explorePro": "Explore Kompz Premium",
+    "opensInNewTab": "(opens in a new tab)",
+    "ctaHeading": "Build it with Kompz",
+    "ctaBody": "Free animated React components you install with the shadcn CLI. Need full blocks and pages? Kompz Premium has them."
+  },
+  "blog": {
+    "title": "Blog",
+    "description": "Notes on building animated React interfaces: new Kompz components, Kompz Premium blocks, motion patterns and how they are made.",
+    "heading": "Blog",
+    "intro": "Notes on building animated React interfaces, new components and how they are made.",
+    "rss": "RSS feed",
+    "empty": "No posts yet.",
+    "label": "Blog",
+    "pro": "Kompz Premium",
+    "native": "React Native",
+    "draft": "Draft",
+    "back": "All posts",
+    "published": "<time></time>"
+  }
+}

@@ -1,0 +1,190 @@
+import { InstagramIcon } from "@/components/app/icons";
+import type { ComponentProps, ReactNode } from "react";
+import { useTranslations } from "use-intl";
+import { Tooltip } from "@/components/motion/tooltip";
+import { FooterWordmark } from "./footer-wordmark";
+import { categoryPath, NATIVE_PATH } from "@/lib/component-paths";
+import { Link } from "@/lib/navigation";
+
+const INSTAGRAM_URL = "https://instagram.com/mazhar_ansari34";
+
+
+const LEGAL_PAGES = ["privacy", "terms", "refunds"] as const;
+
+// A constant, not `new Date()`: prerendered HTML and the client must render the same year.
+const COPYRIGHT_YEAR = 2026;
+
+type FooterLink = { href: string; label: string };
+
+/**
+ * Site pages go through the router; anything else is a plain anchor, new tab
+ * if off-site. Other props (a tooltip's ref and aria) reach the anchor.
+ */
+function FooterAnchor({
+  href,
+  children,
+  ...props
+}: Omit<ComponentProps<"a">, "href"> & { href: string; children: ReactNode }) {
+  if (href.startsWith("/") && !href.includes(".")) {
+    return (
+      <Link prefetch={false} href={href} {...props}>
+        {children}
+      </Link>
+    );
+  }
+  const external = href.startsWith("http");
+  return (
+    <a
+      href={href}
+      target={external ? "_blank" : undefined}
+      rel={external ? "noreferrer noopener" : undefined}
+      {...props}
+    >
+      {children}
+    </a>
+  );
+}
+
+const LINK = "text-sm text-muted-foreground transition-colors hover:text-foreground";
+const ICON_BUTTON =
+  "grid size-9 place-items-center rounded-full text-muted-foreground outline-none transition-colors hover:bg-muted hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring";
+
+/**
+ * The site footer: the brand with social links, four short link columns, and
+ * a bottom bar with legal links and our other products, then the "Kompz"
+ * keycaps to sign off. Individual components are linked from the sidebar,
+ * category pages and sitemap, not from here.
+ */
+export function SiteFooter() {
+  const t = useTranslations("Chrome");
+
+  const columns: { id: string; title: string; links: FooterLink[] }[] = [
+    {
+      id: "library",
+      title: t("footer.columns.library"),
+      links: [
+        { href: categoryPath("motion"), label: t("header.components") },
+        { href: categoryPath("blocks"), label: t("header.blocks") },
+        { href: categoryPath("agents"), label: t("header.agents") },
+        { href: categoryPath("charts"), label: t("header.charts") },
+        { href: categoryPath("micro-interactions"), label: t("header.micro-interactions") },
+        { href: categoryPath("sounds"), label: t("header.sounds") },
+        { href: categoryPath("casino"), label: t("header.casino") },
+        { href: NATIVE_PATH, label: t("header.reactNative") },
+      ],
+    },
+    {
+      id: "learn",
+      title: t("footer.columns.learn"),
+      links: [
+        { href: "/docs/motion-patterns", label: t("header.motionGuides") },
+        { href: "/guides", label: t("header.howToGuides") },
+        { href: "/docs/theme", label: t("docsPages.theming") },
+        { href: "/alternatives", label: t("footer.compare") },
+        { href: "/blog", label: t("footer.blog") },
+        { href: "/changelog", label: t("header.changelog") },
+      ],
+    },
+    {
+      id: "agents",
+      title: t("footer.columns.agents"),
+      links: [
+        { href: "/docs/ai-agents", label: t("footer.agentGuide") },
+        { href: "/docs/ai-agents#mcp-server", label: t("footer.mcpServer") },
+        { href: "/llms.txt", label: "llms.txt" },
+      ],
+    },
+    {
+      id: "kompz",
+      title: t("footer.columns.kompz"),
+      links: [
+        { href: "/about", label: t("footer.about") },
+        { href: "/templates", label: "Templates" },
+        { href: "/hero-sections", label: "Hero Sections" },
+        { href: "/icons", label: "Icons" },
+        { href: "/playground", label: t("header.playground") },
+        { href: "/themes", label: t("header.themes") },
+        { href: "/brand", label: t("footer.brand") },
+        { href: INSTAGRAM_URL, label: "Instagram" },
+        { href: "/admin", label: "Admin" },
+      ],
+    },
+  ];
+
+  const socials = [
+    { href: INSTAGRAM_URL, label: "Instagram", icon: <InstagramIcon aria-hidden="true" className="size-4" /> },
+  ];
+
+  return (
+    <footer className="relative isolate overflow-hidden border-t border-border/60">
+      <div className="relative z-10 mx-auto grid w-full max-w-6xl grid-cols-2 gap-x-8 gap-y-10 px-4 pt-14 pb-8 md:grid-cols-4 lg:grid-cols-[1.6fr_repeat(4,minmax(0,1fr))]">
+        {/* Brand: its own row until the columns fit beside it. */}
+        <div className="col-span-2 max-w-xs md:col-span-4 lg:col-span-1">
+          <Link prefetch={false} href="/" className="inline-flex items-center gap-2.5">
+            <img src="/kompz-mark.svg" alt="" width={28} height={28} className="size-7 rounded-full" />
+            <span className="text-lg font-medium tracking-[-0.01em] text-foreground">Kompz</span>
+          </Link>
+          <p className="mt-3 text-sm leading-6 text-muted-foreground">{t("footer.description")}</p>
+          <p className="mt-3 text-sm text-muted-foreground">
+            {t.rich("footer.createdBy", {
+              link: (chunks) => (
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noreferrer noopener"
+                  className="text-foreground underline-offset-4 transition-colors hover:underline"
+                >
+                  {chunks}
+                </a>
+              ),
+            })}
+          </p>
+          <ul className="mt-3 -ml-2 flex items-center gap-0.5">
+            {socials.map((social) => (
+              <li key={social.label}>
+                <Tooltip content={social.label} side="top">
+                  <FooterAnchor href={social.href} className={ICON_BUTTON}>
+                    {social.icon}
+                    <span className="sr-only">{social.label}</span>
+                  </FooterAnchor>
+                </Tooltip>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {columns.map((column) => (
+          <nav key={column.id} aria-label={column.title}>
+            <p className="text-xs font-medium tracking-wider text-muted-foreground uppercase">{column.title}</p>
+            <ul className="mt-4 space-y-2.5">
+              {column.links.map((link) => (
+                <li key={link.href}>
+                  <FooterAnchor href={link.href} className={LINK}>
+                    {link.label}
+                  </FooterAnchor>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
+
+        <div className="col-span-full flex flex-col gap-3 border-t border-border/60 pt-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+          <p>{t("footer.copyright", { year: COPYRIGHT_YEAR })}</p>
+          <nav aria-label={t("footer.legal")}>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2">
+              {LEGAL_PAGES.map((page) => (
+                <li key={page}>
+                  <Link prefetch={false} href={`/${page}`} className="transition-colors hover:text-foreground">
+                    {t(`footer.${page}`)}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      </div>
+
+      <FooterWordmark />
+    </footer>
+  );
+}

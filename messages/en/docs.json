@@ -1,0 +1,188 @@
+{
+  "newBadge": "New",
+  "category": {
+    "new": "New",
+    "ogImageAlt": "{name} components by Kompz",
+    "motion": {
+      "title": "Animated React Components: Free Framer Motion UI",
+      "heading": "Animated React components",
+      "description": "Explore free, open-source animated React components built with Motion and Tailwind CSS. Copy the TypeScript source into your app and customize every interaction.",
+      "allLabel": "All animated components"
+    },
+    "blocks": {
+      "title": "Animated React UI Blocks - Product-Ready Motion",
+      "heading": "Animated React UI blocks",
+      "description": "Explore product-ready animated React blocks built with Motion and Tailwind CSS. Copy complete interactions into your app and adapt the source to your product.",
+      "allLabel": "All animated blocks"
+    },
+    "charts": {
+      "title": "Animated React Charts - Heatmaps and Price Targets",
+      "heading": "Animated React charts",
+      "description": "Explore interactive activity heatmaps, monthly returns, and price target charts. Copy the React source and customize it for your data.",
+      "allLabel": "All charts"
+    },
+    "casino": {
+      "title": "Animated React Casino Games: Crash, Mines, Plinko and Slide",
+      "heading": "Animated React casino games",
+      "description": "Explore animated crash, mines, plinko and slide games with fair built-in outcomes or server-decided results. Copy the React source and wire it to your own game logic.",
+      "allLabel": "All casino games"
+    },
+    "micro-interactions": {
+      "title": "React Micro Interactions",
+      "heading": "Micro Interactions",
+      "subheading": "Small animated controls for React. Copy the source and drop them in.",
+      "description": "Small animated controls for React: likes, votes, saves, follows, polls, reactions, sharing, downloads, deletes and more. Copy the source and drop them in.",
+      "allLabel": "All micro interactions",
+      "filterLabel": "Filter by interaction",
+      "filters": {
+        "all": "All",
+        "tap": "Tap",
+        "select": "Select",
+        "feedback": "Feedback"
+      },
+      "open": "Open {name}",
+      "play": "Play {name}",
+      "pause": "Pause {name}"
+    },
+    "sounds": {
+      "title": "UI Sound Effects for React",
+      "heading": "Sounds",
+      "subheading": "Interface sounds for the web, synthesized live. Press one to hear it.",
+      "description": "Forty-eight interface sounds for React: tap, press, type, select, toggle, open, close, success, error, notify, check, send and more. Synthesized live with Web Audio, no audio files. Install one or all.",
+      "allLabel": "All sounds",
+      "muted": "Sounds are muted. Turn them on",
+      "keysHint": "Play them from the keys: 1 to 0, then letters A to Z."
+    },
+    "agents": {
+      "title": "AI Agent Components - Animated React AI Interfaces",
+      "heading": "Animated AI agent components",
+      "description": "Build clear, responsive AI experiences with open-source React components for agent reasoning, progress, tool activity, and conversation states.",
+      "allLabel": "All agent components"
+    },
+    "agentGroups": {
+      "conversation": {
+        "title": "Conversation components",
+        "description": "Compose prompts, arrange sender-aware messages, shape conversational surfaces, and keep streamed turns stable while the reader moves through the transcript."
+      },
+      "responses": {
+        "title": "Response and evidence components",
+        "description": "Render rich answers as they arrive, reveal completion actions at the right time, and connect generated claims to inspectable sources."
+      },
+      "progress": {
+        "title": "Progress and planning components",
+        "description": "Communicate unknown waits, durable task plans, and chronological agent activity without inventing precision or exposing an unfiltered trace."
+      },
+      "tools": {
+        "title": "Tool and code components",
+        "description": "Present execution outcomes, generated source, and file changes with bounded streaming, stable highlighting, and inspectable completion states."
+      },
+      "humanControl": {
+        "title": "Human-in-the-loop components",
+        "description": "Pause agent work for a scoped permission, clarification, review, or decision, then preserve the resolved outcome in the run history."
+      }
+    }
+  },
+  "component": {
+    "seoTitle": "Animated {name} for React",
+    "metaDescription": "{description} Free, open-source React and Next.js motion component. Copy-paste the source or install with shadcn.",
+    "ogImageAlt": "{name} component preview",
+    "preview": "Preview",
+    "usage": "Usage",
+    "code": "Code",
+    "viewCode": "View code",
+    "hideCode": "Hide code",
+    "files": "Files",
+    "copyAll": "Copy all",
+    "loadError": "Couldn't load this file. Reload the page to try again.",
+    "lines": "{count, plural, one {# line} other {# lines}}",
+    "moreVariants": "More in {name}",
+    "variantSeoTitle": "{name} for React",
+    "install": "Install",
+    "installDescription": "Add it with the shadcn CLI, or copy the source manually.",
+    "apiReference": "API Reference",
+    "composition": "Composition",
+    "howItWorks": "How it works",
+    "note": "Note:",
+    "relatedComponents": "Related components",
+    "updated": "Updated <time>{date}</time>",
+    "contributedBy": "Contributed by",
+    "includesDesignsBy": "Includes designs by",
+    "opensInNewTab": "(opens in a new tab)",
+    "alsoOnNative": "Also on React Native."
+  },
+  "install": {
+    "cli": "CLI",
+    "manual": "Manual",
+    "themeNotice": "Needs Kompz's theme tokens once: paste the theme CSS, or with shadcn run <code>npx shadcn add https://kompz.pages.dev/r/theme.json</code>. <link>Theme setup</link>",
+    "dependencies": "Install dependencies",
+    "addFiles": "{count, plural, one {Add # file} other {Add # files}}",
+    "filesHint": "Put each file at the same path in your project. Read or copy them one at a time in the Code tab above.",
+    "copyAll": "Copy all"
+  },
+  "copyButton": {
+    "copy": "Copy code",
+    "copied": "Copied"
+  },
+  "headingAnchor": {
+    "copy": "Copy link",
+    "copyAria": "Copy link to {section}",
+    "copied": "Link copied"
+  },
+  "expandCode": "Expand Code",
+  "copyPage": {
+    "copy": "Copy Page",
+    "tryAgain": "Try again",
+    "copyAria": "Copy page as Markdown",
+    "copiedAria": "Page copied",
+    "errorAria": "Copy failed. Try again",
+    "moreActions": "More page actions",
+    "viewMarkdown": "View as Markdown",
+    "openIn": "Open in {app}"
+  },
+  "keepInMind": {
+    "title": "Keep in mind",
+    "body": "Some components on this site are inspired by or recreated from existing work across the web. I'm not here to take credit; just to learn, experiment, and sometimes push things a bit further. If something looks familiar and I forgot to mention you, <link>reach out</link> and I'll fix that right away."
+  },
+  "proCard": {
+    "heading": "Limited Offer",
+    "summary": "450+ blocks and premium motion components for React, Next.js and React Native.",
+    "price": "{price} lifetime access",
+    "explore": "Explore Kompz Premium"
+  },
+  "proSale": {
+    "heading": "Christmas sale: {percent}% off",
+    "price": "<del>{was}</del> {price} lifetime access",
+    "ends": "Until {end}, applied at checkout"
+  },
+  "proMobileCard": {
+    "title": "Need full screens?",
+    "description": "70+ React Native blocks and screens, from onboarding and paywalls to profile and checkout, are live in Kompz Premium for mobile.",
+    "cta": "Explore Kompz Premium Mobile"
+  },
+  "sponsorCard": {
+    "title": "Sponsors",
+    "tier": "Diamond",
+    "become": "Become a sponsor",
+    "taglines": {
+      "kompz": ""
+    }
+  },
+  "pager": {
+    "label": "Previous and next components",
+    "previous": "Previous",
+    "next": "Next",
+    "previousNamed": "Previous: {name}",
+    "nextNamed": "Next: {name}"
+  },
+  "previewExpand": {
+    "expand": "Expand preview",
+    "replay": "Replay preview",
+    "exit": "Exit expanded preview",
+    "exitTitle": "Exit (Esc)"
+  },
+  "propsTable": {
+    "prop": "Prop",
+    "type": "Type",
+    "default": "Default"
+  }
+}

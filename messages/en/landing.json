@@ -1,0 +1,119 @@
+{
+  "hero": {
+    "headline": "Animated components for React and React Native",
+    "subtitle": "Copy-paste components built with Framer Motion and Tailwind CSS. Install one with the shadcn CLI and the source is yours.",
+    "browseComponents": "Browse components",
+    "explorePro": "Explore Pro",
+    "opensInNewTab": "(opens in a new tab)",
+    "repoOnGitHub": "{name} on Instagram",
+    "libraryCount": "<num>{count}</num> <muted>{library}</muted><sr> components</sr>",
+    "categoriesLabel": "Browse by category"
+  },
+  "home": {
+    "worksWith": "Works with",
+    "sponsoredBy": "Sponsored by",
+    "wall": {
+      "title": "Play with it.",
+      "titleMuted": "Every tile is the real component, running live.",
+      "browseAll": "Browse all components",
+      "filterLabel": "Filter by interaction",
+      "filters": {
+        "all": "All",
+        "hover": "Hover",
+        "press": "Press",
+        "drag": "Drag",
+        "type": "Type",
+        "loading": "Loading",
+        "sound": "Sound"
+      }
+    }
+  },
+  "card": {
+    "view": "View {name}"
+  },
+  "agents": {
+    "title": "Built for agents.",
+    "titleMuted": "Your coding agent can find, read and install any Kompz component.",
+    "guide": "Agent guide",
+    "mcp": {
+      "title": "MCP server",
+      "description": "Claude Code, Codex and Cursor search the library and pull the install command themselves.",
+      "prompt": "Add a toast stack that swipes away",
+      "reply": "Added Animated Toast Stack in components/motion. It stacks new toasts and dismisses them on swipe."
+    },
+    "cli": {
+      "title": "One command",
+      "description": "Every component installs through the shadcn registry, with its helpers."
+    },
+    "skill": {
+      "title": "Agent Skill",
+      "description": "Teach your agent Kompz's motion rules: tokens, springs and reduced motion."
+    },
+    "docs": {
+      "title": "Docs your agent can read",
+      "description": "Every page is Markdown too. Copy it, or open it in Claude, ChatGPT or v0.",
+      "copyPage": "Copy Page",
+      "openIn": "Open in {app}"
+    }
+  },
+  "native": {
+    "title": "Same motion, on React Native.",
+    "titleMuted": "{count} components rebuilt for touch with Reanimated, Gesture Handler and Uniwind.",
+    "browse": "Browse native components",
+    "playClips": "Play clips",
+    "pauseClips": "Pause clips"
+  },
+  "testimonials": {
+    "builders": "<strong>{count}</strong> builders use Kompz",
+    "title": "Loved by builders",
+    "subtitle": "What people say about Kompz on X.",
+    "verified": "Verified account",
+    "opensPost": "(opens the post on X in a new tab)"
+  },
+  "pro": {
+    "title": "Go further with Pro.",
+    "titleMuted": "Premium blocks, full landing templates and React Native screens, for one lifetime price.",
+    "features": {
+      "blocks": "366+ premium blocks",
+      "mobile": "70+ React Native screens",
+      "templates": "Full landing templates",
+      "illustrations": "Animated illustrations"
+    },
+    "price": "{price} lifetime",
+    "explore": "Explore Kompz Premium"
+  },
+  "faq": {
+    "title": "A few things to know.",
+    "titleMuted": "Short answers to what people ask first.",
+    "free": {
+      "question": "Is Kompz free for commercial projects?",
+      "answer": "Yes. The public Kompz library is MIT licensed, including commercial use and modification. Keep the copyright and license notice in copies or substantial portions of the source. <link>Read the license</link>. Kompz Premium has a separate paid license."
+    },
+    "install": {
+      "question": "How do I install a component?",
+      "answer": "Open a component page and copy its shadcn CLI command, such as <code>{command}</code>. You can also use npm, pnpm, or yarn, or copy the source from the Manual tab."
+    },
+    "reactNative": {
+      "question": "Does Kompz work with React Native?",
+      "answer": "Yes. Kompz Native brings Kompz's components to Expo and bare React Native apps, built with Reanimated, Gesture Handler, and Uniwind. After the <setup>one-time setup</setup>, add one with <code>{command}</code>. Every <components>React Native component</components> page has a recording to watch it in motion first."
+    },
+    "pro": {
+      "question": "Do I need Pro to use the free components?",
+      "answer": "No. The public library works independently of Pro. Pro is a separate collection of premium components and animated blocks; the Lifetime plan also includes full templates and animated illustrations."
+    }
+  },
+  "contact": {
+    "eyebrow": "Work with me",
+    "title": "Need components built for your product?",
+    "description": "Custom motion and frontend systems, built to spec.",
+    "bookCall": "Message on Instagram",
+    "email": "@mazhar_ansari34",
+    "servicesLabel": "What I build",
+    "services": {
+      "components": "Custom motion components",
+      "systems": "Design systems in code",
+      "landing": "Landing pages that move",
+      "native": "React Native interfaces"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+"use client";
+import { TestimonialWall } from "@/components/motion/testimonial-wall";
+export function TestimonialWallPreview() {
+  return <div style={{width:"100%",maxWidth:"100%",overflow:"hidden",["--ui-tw-height" as string]:"340px"}}><TestimonialWall items={[{quote:"The components dropped straight into our app and just worked.",name:"Ayesha Khan",role:"Product Designer",company:"Fieldnote",rating:5,verified:true},{quote:"Copy, paste, ship. The previews are exactly what you get.",name:"Bilal Ahmed",role:"Frontend Lead",company:"Shopstack",rating:5},{quote:"Our landing page went from plain to premium in an afternoon.",name:"Sara Iqbal",role:"Founder",company:"Glowlab",rating:5,verified:true},{quote:"Clean code, no lock-in, and the motion feels expensive.",name:"Usman Tariq",role:"Engineer",company:"Devkit",rating:4},{quote:"The agent UI pieces saved us weeks of fiddly work.",name:"Mahnoor Fatima",role:"PM",company:"Agently",rating:5},{quote:"Best free library we have tried this year.",name:"Ali Raza",role:"Indie Hacker",rating:5}]} /></div>;
+}
