@@ -4,7 +4,7 @@ import "@/lib/arc-foundation.css";
 export function ArcExpandingSearchPreview() {
   return (
     <div className="arc-scope" style={{ display: "grid", placeItems: "center", width: "100%", minHeight: 180 }}>
-      <div style={{ width: "min(360px,100%)" }}>
+      <div style={{ width: "min(240px,100%)" }}>
         <ExpandingSearch
           label="Search projects"
           items={[

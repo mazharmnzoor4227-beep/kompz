@@ -1,4 +1,5 @@
 "use client";
+import "@/lib/bencho-tokens.css";
 import { ActionNode } from "@/components/agents/bencho-action-node";
 export function BenchoActionNodePreview() {
   return (

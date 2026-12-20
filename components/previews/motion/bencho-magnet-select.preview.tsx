@@ -1,4 +1,5 @@
 "use client";
+import "@/lib/bencho-tokens.css";
 import { MagneticSelect } from "@/components/motion/bencho-magnet-select";
 export function BenchoMagnetSelectPreview() {
   return (

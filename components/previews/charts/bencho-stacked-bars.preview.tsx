@@ -1,4 +1,5 @@
 "use client";
+import "@/lib/bencho-tokens.css";
 import { StackedBars } from "@/components/charts/bencho-stacked-bars";
 export function BenchoStackedBarsPreview() {
   return (

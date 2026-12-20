@@ -1,4 +1,5 @@
 "use client";
+import "@/lib/bencho-tokens.css";
 import { HeatWord } from "@/components/motion/bencho-heat-word";
 export function BenchoHeatWordPreview() {
   return (

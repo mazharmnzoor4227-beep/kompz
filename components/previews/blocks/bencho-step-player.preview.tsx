@@ -1,4 +1,5 @@
 "use client";
+import "@/lib/bencho-tokens.css";
 import { StepPlayer } from "@/components/motion/bencho-step-player";
 export function BenchoStepPlayerPreview() {
   return (

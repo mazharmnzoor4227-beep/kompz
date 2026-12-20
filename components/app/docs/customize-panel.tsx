@@ -46,7 +46,7 @@ export function CustomizePanel({
           <CopyButton text={livePrompt} />
         </div>
       </div>
-      <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+      <div className="mt-4 grid min-w-0 gap-3 sm:grid-cols-2 lg:grid-cols-5">
         <label className="grid gap-1 text-xs text-muted-foreground">
           {t("customizeColor")}
           <input
@@ -65,6 +65,7 @@ export function CustomizePanel({
             step={0.05}
             value={values.size}
             onChange={(event) => setValues({ ...values, size: Number(event.target.value) })}
+            className="w-full min-w-0"
           />
         </label>
         <label className="grid gap-1 text-xs text-muted-foreground">
@@ -76,6 +77,7 @@ export function CustomizePanel({
             step={1}
             value={values.radius}
             onChange={(event) => setValues({ ...values, radius: Number(event.target.value) })}
+            className="w-full min-w-0"
           />
         </label>
         <label className="grid gap-1 text-xs text-muted-foreground">
@@ -87,6 +89,7 @@ export function CustomizePanel({
             step={0.05}
             value={values.speed}
             onChange={(event) => setValues({ ...values, speed: Number(event.target.value) })}
+            className="w-full min-w-0"
           />
         </label>
         <label className="grid gap-1 text-xs text-muted-foreground">
@@ -95,7 +98,7 @@ export function CustomizePanel({
             type="text"
             value={values.text}
             onChange={(event) => setValues({ ...values, text: event.target.value })}
-            className="h-9 rounded-lg border border-border bg-background px-2 text-sm text-foreground"
+            className="h-9 w-full min-w-0 rounded-lg border border-border bg-background px-2 text-sm text-foreground"
           />
         </label>
       </div>

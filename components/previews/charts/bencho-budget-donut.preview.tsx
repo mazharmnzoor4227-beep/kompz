@@ -1,4 +1,5 @@
 "use client";
+import "@/lib/bencho-tokens.css";
 import { BudgetDonut } from "@/components/charts/bencho-budget-donut";
 export function BenchoBudgetDonutPreview() {
   return (

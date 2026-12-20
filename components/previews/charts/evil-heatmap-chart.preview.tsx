@@ -37,7 +37,7 @@ const chartConfig = {
 
 export function EvilHeatmapChartPreview() {
   return (
-    <div style={{ width: "min(520px,100%)" }}>
+    <div style={{ width: "min(520px,100%)", height: 220 }}>
       <EvilHeatmapChart className="h-full w-full p-4" data={data} config={chartConfig}>
         <EvilHeatmapChart.Cell dataKey="contributions" />
         <EvilHeatmapChart.MonthLabel />

@@ -1,4 +1,5 @@
 "use client";
+import "@/lib/bencho-tokens.css";
 import { AsciiWake } from "@/components/motion/bencho-ascii-wake";
 export function BenchoAsciiWakePreview() {
   return (
