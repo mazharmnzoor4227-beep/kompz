@@ -14,6 +14,126 @@ export const SEO_TITLE_MAX = 60;
 export const SEO_DESCRIPTION_MAX = 165;
 
 export const componentSeo: Record<string, ComponentSeo> = {
+  "date-picker": {
+    title: "React Date Picker Component, Free Source",
+    description: "Free React date picker component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "filter-menu": {
+    title: "React Filter Menu Component, Free Source",
+    description: "Free React filter menu component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "form-field": {
+    title: "React Form Field Component, Free Source",
+    description: "Free React form field component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "hover-card": {
+    title: "React Hover Card Component, Free Source",
+    description: "Free React hover card component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "kbd": {
+    title: "React Kbd Component, Free Source",
+    description: "Free React kbd component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "profile-menu": {
+    title: "React Profile Menu Component, Free Source",
+    description: "Free React profile menu component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "resizable": {
+    title: "React Resizable Component, Free Source",
+    description: "Free React resizable component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "scroll-area": {
+    title: "React Scroll Area Component, Free Source",
+    description: "Free React scroll area component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "separator": {
+    title: "React Separator Component, Free Source",
+    description: "Free React separator component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "text-area": {
+    title: "React Text Area Component, Free Source",
+    description: "Free React text area component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "time-picker": {
+    title: "React Time Picker Component, Free Source",
+    description: "Free React time picker component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "tips-panel": {
+    title: "React Tips Panel Component, Free Source",
+    description: "Free React tips panel component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "cover-flow": {
+    title: "React Cover Flow Component, Free Source",
+    description: "Free React cover flow component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "empty-calendar": {
+    title: "React Empty Calendar Component, Free Source",
+    description: "Free React empty calendar component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "frost-cloud": {
+    title: "React Frost Cloud Component, Free Source",
+    description: "Free React frost cloud component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "glow-cloud": {
+    title: "React Glow Cloud Component, Free Source",
+    description: "Free React glow cloud component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "integration-beam": {
+    title: "React Integration Beam Component, Free Source",
+    description: "Free React integration beam component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "integration-grid": {
+    title: "React Integration Grid Component, Free Source",
+    description: "Free React integration grid component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "layer-stack": {
+    title: "React Layer Stack Component, Free Source",
+    description: "Free React layer stack component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "logo-cluster": {
+    title: "React Logo Cluster Component, Free Source",
+    description: "Free React logo cluster component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "region-dach": {
+    title: "React Region Map Component, Free Source",
+    description: "Free React region map component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "side-folder": {
+    title: "React Side Folder Component, Free Source",
+    description: "Free React side folder component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "tab-overload": {
+    title: "React Tab Overload Component, Free Source",
+    description: "Free React tab overload component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "agent-team": {
+    title: "React Agent Team Component, Free Source",
+    description: "Free React agent team component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "enrichment-orbit": {
+    title: "React Enrichment Orbit Component, Free Source",
+    description: "Free React enrichment orbit component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "ghosted-chat": {
+    title: "React Ghosted Chat Component, Free Source",
+    description: "Free React ghosted chat component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "lead-sourcing": {
+    title: "React Lead Sourcing Component, Free Source",
+    description: "Free React lead sourcing component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "model-orbit": {
+    title: "React Model Orbit Component, Free Source",
+    description: "Free React model orbit component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "model-wheel": {
+    title: "React Model Wheel Component, Free Source",
+    description: "Free React model wheel component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "team-invite": {
+    title: "React Team Invite Component, Free Source",
+    description: "Free React team invite component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
   "skeleton": {
     title: "React Skeleton Component, Free Source",
     description: "Free React skeleton component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",
