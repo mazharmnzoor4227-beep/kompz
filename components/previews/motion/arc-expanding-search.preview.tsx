@@ -6,6 +6,7 @@ export function ArcExpandingSearchPreview() {
     <div className="arc-scope" style={{ display: "grid", placeItems: "center", width: "100%", minHeight: 180 }}>
       <div style={{ width: "min(240px,100%)" }}>
         <ExpandingSearch
+          anchor="start"
           label="Search projects"
           items={[
             { id: "1", title: "Kompz site", meta: "Docs", group: "Projects" },
