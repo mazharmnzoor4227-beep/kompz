@@ -13,6 +13,11 @@ export const changelogEntries: ChangelogEntry[] = [
     "items": [
       {
         "type": "new",
+        "text": "30 more exact affectUI components: Date Picker, Filter Menu, Form Field, Kbd, Resizable, Scroll Area, Separator, Text Area, Time Picker and illustrations in Components; Hover Card in Micro Interactions; Profile Menu and Tips Panel in Blocks; Agent Team, Enrichment Orbit, Ghosted Chat, Lead Sourcing, Model Orbit, Model Wheel and Team Invite in AI Agents. Each page credits affectUI (MIT).",
+        "href": "/components/motion"
+      },
+      {
+        "type": "new",
         "text": "12 more exact affectUI components: Comment Thread, Change Summary, Email Draft, Smart Recommendation, Progress Tracker and Message Actions in AI Agents; Grid Background, Number Ticker, Shimmer Loader, Text Reveal, Empty State and Skeleton in Components. Preview layers, mobile preview and white-theme embeds fixed.",
         "href": "/components/agents"
       },

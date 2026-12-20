@@ -15,6 +15,96 @@ function dynamic(load: () => Promise<ComponentType>): ComponentType {
 }
 
 export const previews: Record<string, ComponentType> = {
+  "motion/date-picker": dynamic(() =>
+    import("./motion/date-picker.preview").then((m) => m.DatePickerPreview),
+  ),
+  "motion/filter-menu": dynamic(() =>
+    import("./motion/filter-menu.preview").then((m) => m.FilterMenuPreview),
+  ),
+  "motion/form-field": dynamic(() =>
+    import("./motion/form-field.preview").then((m) => m.FormFieldPreview),
+  ),
+  "micro-interactions/hover-card": dynamic(() =>
+    import("./micro-interactions/hover-card.preview").then((m) => m.HoverCardPreview),
+  ),
+  "motion/kbd": dynamic(() =>
+    import("./motion/kbd.preview").then((m) => m.KbdPreview),
+  ),
+  "blocks/profile-menu": dynamic(() =>
+    import("./blocks/profile-menu.preview").then((m) => m.ProfileMenuPreview),
+  ),
+  "motion/resizable": dynamic(() =>
+    import("./motion/resizable.preview").then((m) => m.ResizablePreview),
+  ),
+  "motion/scroll-area": dynamic(() =>
+    import("./motion/scroll-area.preview").then((m) => m.ScrollAreaPreview),
+  ),
+  "motion/separator": dynamic(() =>
+    import("./motion/separator.preview").then((m) => m.SeparatorPreview),
+  ),
+  "motion/text-area": dynamic(() =>
+    import("./motion/text-area.preview").then((m) => m.TextAreaPreview),
+  ),
+  "motion/time-picker": dynamic(() =>
+    import("./motion/time-picker.preview").then((m) => m.TimePickerPreview),
+  ),
+  "blocks/tips-panel": dynamic(() =>
+    import("./blocks/tips-panel.preview").then((m) => m.TipsPanelPreview),
+  ),
+  "motion/cover-flow": dynamic(() =>
+    import("./motion/cover-flow.preview").then((m) => m.CoverFlowPreview),
+  ),
+  "motion/empty-calendar": dynamic(() =>
+    import("./motion/empty-calendar.preview").then((m) => m.EmptyCalendarPreview),
+  ),
+  "motion/frost-cloud": dynamic(() =>
+    import("./motion/frost-cloud.preview").then((m) => m.FrostCloudPreview),
+  ),
+  "motion/glow-cloud": dynamic(() =>
+    import("./motion/glow-cloud.preview").then((m) => m.GlowCloudPreview),
+  ),
+  "motion/integration-beam": dynamic(() =>
+    import("./motion/integration-beam.preview").then((m) => m.IntegrationBeamPreview),
+  ),
+  "motion/integration-grid": dynamic(() =>
+    import("./motion/integration-grid.preview").then((m) => m.IntegrationGridPreview),
+  ),
+  "motion/layer-stack": dynamic(() =>
+    import("./motion/layer-stack.preview").then((m) => m.LayerStackPreview),
+  ),
+  "motion/logo-cluster": dynamic(() =>
+    import("./motion/logo-cluster.preview").then((m) => m.LogoClusterPreview),
+  ),
+  "motion/region-dach": dynamic(() =>
+    import("./motion/region-dach.preview").then((m) => m.RegionDachPreview),
+  ),
+  "motion/side-folder": dynamic(() =>
+    import("./motion/side-folder.preview").then((m) => m.SideFolderPreview),
+  ),
+  "motion/tab-overload": dynamic(() =>
+    import("./motion/tab-overload.preview").then((m) => m.TabOverloadPreview),
+  ),
+  "agents/agent-team": dynamic(() =>
+    import("./agents/agent-team.preview").then((m) => m.AgentTeamPreview),
+  ),
+  "agents/enrichment-orbit": dynamic(() =>
+    import("./agents/enrichment-orbit.preview").then((m) => m.EnrichmentOrbitPreview),
+  ),
+  "agents/ghosted-chat": dynamic(() =>
+    import("./agents/ghosted-chat.preview").then((m) => m.GhostedChatPreview),
+  ),
+  "agents/lead-sourcing": dynamic(() =>
+    import("./agents/lead-sourcing.preview").then((m) => m.LeadSourcingPreview),
+  ),
+  "agents/model-orbit": dynamic(() =>
+    import("./agents/model-orbit.preview").then((m) => m.ModelOrbitPreview),
+  ),
+  "agents/model-wheel": dynamic(() =>
+    import("./agents/model-wheel.preview").then((m) => m.ModelWheelPreview),
+  ),
+  "agents/team-invite": dynamic(() =>
+    import("./agents/team-invite.preview").then((m) => m.TeamInvitePreview),
+  ),
   "motion/number-ticker": dynamic(() =>
     import("./motion/number-ticker.preview").then((m) => m.NumberTickerPreview),
   ),
