@@ -54,7 +54,7 @@ export function PreviewCard({
 
   return (
     <PreviewExpand stageId={stageId}>
-      <div className="flex flex-col gap-2 rounded-3xl bg-card p-2">
+      <div className="flex flex-col gap-2 rounded-3xl border border-border bg-background p-2">
         <div className="relative">
           <PreviewExpandStage
             className={cn(

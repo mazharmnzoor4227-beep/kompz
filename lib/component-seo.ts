@@ -14,6 +14,214 @@ export const SEO_TITLE_MAX = 60;
 export const SEO_DESCRIPTION_MAX = 165;
 
 export const componentSeo: Record<string, ComponentSeo> = {
+  "komp-prompt-composer": {
+    title: "React Prompt Composer, Kompz Original",
+    description: "Free Kompz Original React Prompt Composer. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-run-timeline": {
+    title: "React Run Timeline, Kompz Original",
+    description: "Free Kompz Original React Run Timeline. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-model-picker": {
+    title: "React Model Picker, Kompz Original",
+    description: "Free Kompz Original React Model Picker. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-handoff-card": {
+    title: "React Handoff Card, Kompz Original",
+    description: "Free Kompz Original React Handoff Card. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-pricing-toggle": {
+    title: "React Pricing Toggle, Kompz Original",
+    description: "Free Kompz Original React Pricing Toggle. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-feature-bento": {
+    title: "React Feature Bento, Kompz Original",
+    description: "Free Kompz Original React Feature Bento. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-waitlist-form": {
+    title: "React Waitlist Form, Kompz Original",
+    description: "Free Kompz Original React Waitlist Form. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-spotlight-search": {
+    title: "React Spotlight Search, Kompz Original",
+    description: "Free Kompz Original React Spotlight Search. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-segmented": {
+    title: "React Segmented Control, Kompz Original",
+    description: "Free Kompz Original React Segmented Control. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-heart-burst": {
+    title: "React Heart Burst, Kompz Original",
+    description: "Free Kompz Original React Heart Burst. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-hero-aurora": {
+    title: "React Aurora Hero, Kompz Original",
+    description: "Free Kompz Original React Aurora Hero. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "komp-hero-stats": {
+    title: "React Stats Hero, Kompz Original",
+    description: "Free Kompz Original React Stats Hero. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "evil-area-chart": {
+    title: "React Area Chart Component, Free Source",
+    description: "Free React Area Chart copied exactly from EvilCharts (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "evil-radar-chart": {
+    title: "React Radar Chart Component, Free Source",
+    description: "Free React Radar Chart copied exactly from EvilCharts (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "evil-heatmap-chart": {
+    title: "React Heatmap Chart Component, Free Source",
+    description: "Free React Heatmap Chart copied exactly from EvilCharts (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "evil-radial-chart": {
+    title: "React Radial Chart Component, Free Source",
+    description: "Free React Radial Chart copied exactly from EvilCharts (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-waffle-chart": {
+    title: "React Waffle Chart Component, Free Source",
+    description: "Free React Waffle Chart component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-ridgeline": {
+    title: "React Ridgeline Component, Free Source",
+    description: "Free React Ridgeline component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-brush-chart": {
+    title: "React Brush Chart Component, Free Source",
+    description: "Free React Brush Chart component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-streamgraph": {
+    title: "React Streamgraph Component, Free Source",
+    description: "Free React Streamgraph component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-slope-chart": {
+    title: "React Slope Chart Component, Free Source",
+    description: "Free React Slope Chart component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-signature-pad": {
+    title: "React Signature Pad Component, Free Source",
+    description: "Free React Signature Pad component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-expanding-search": {
+    title: "React Expanding Search Component, Free Source",
+    description: "Free React Expanding Search component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-countdown": {
+    title: "React Countdown Component, Free Source",
+    description: "Free React Countdown component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-slot-text": {
+    title: "React Slot Text Component, Free Source",
+    description: "Free React Slot Text component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-ruler-slider": {
+    title: "React Ruler Slider Component, Free Source",
+    description: "Free React Ruler Slider component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-json-viewer": {
+    title: "React JSON Viewer Component, Free Source",
+    description: "Free React JSON Viewer component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-text-shimmer": {
+    title: "React Text Shimmer Component, Free Source",
+    description: "Free React Text Shimmer component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-in-view-title": {
+    title: "React In View Title Component, Free Source",
+    description: "Free React In View Title component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-reorderable-list": {
+    title: "React Reorderable List Component, Free Source",
+    description: "Free React Reorderable List component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-billing-toggle": {
+    title: "React Billing Toggle Component, Free Source",
+    description: "Free React Billing Toggle component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-icon-morph": {
+    title: "React Icon Morph Component, Free Source",
+    description: "Free React Icon Morph component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-swipe-actions": {
+    title: "React Swipe Actions Component, Free Source",
+    description: "Free React Swipe Actions component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-confirm-morph": {
+    title: "React Confirm Morph Component, Free Source",
+    description: "Free React Confirm Morph component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-usage-meter": {
+    title: "React Usage Meter Component, Free Source",
+    description: "Free React Usage Meter component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-metric-card": {
+    title: "React Metric Card Component, Free Source",
+    description: "Free React Metric Card component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-onboarding-checklist": {
+    title: "React Onboarding Checklist Component, Free Source",
+    description: "Free React Onboarding Checklist component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-comparison-table": {
+    title: "React Comparison Table Component, Free Source",
+    description: "Free React Comparison Table component copied exactly from Arc UI (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-generate": {
+    title: "React Generate Component, Free Source",
+    description: "Free React Generate component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-ascii-wake": {
+    title: "React ASCII Wake Component, Free Source",
+    description: "Free React ASCII Wake component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-slide-confirm": {
+    title: "React Slide Confirm Component, Free Source",
+    description: "Free React Slide Confirm component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-stacked-bars": {
+    title: "React Stacked Bars Component, Free Source",
+    description: "Free React Stacked Bars component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-heat-word": {
+    title: "React Heat Word Component, Free Source",
+    description: "Free React Heat Word component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-step-player": {
+    title: "React Step Player Component, Free Source",
+    description: "Free React Step Player component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-time-scrubber": {
+    title: "React Time Scrubber Component, Free Source",
+    description: "Free React Time Scrubber component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-todo-tower": {
+    title: "React Todo Tower Component, Free Source",
+    description: "Free React Todo Tower component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-magnet-select": {
+    title: "React Magnet Select Component, Free Source",
+    description: "Free React Magnet Select component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-action-node": {
+    title: "React Action Node Component, Free Source",
+    description: "Free React Action Node component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-asset-swap": {
+    title: "React Asset Swap Component, Free Source",
+    description: "Free React Asset Swap component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-card-swap": {
+    title: "React Card Swap Component, Free Source",
+    description: "Free React Card Swap component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-budget-donut": {
+    title: "React Budget Donut Component, Free Source",
+    description: "Free React Budget Donut component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
+  "bencho-image-accordion": {
+    title: "React Image Accordion Component, Free Source",
+    description: "Free React Image Accordion component copied exactly from bencho.dev (MIT). Live preview, copy-paste source and shadcn install.",
+  },
   "date-picker": {
     title: "React Date Picker Component, Free Source",
     description: "Free React date picker component copied exactly from affectUI (MIT). Live preview, copy-paste source and shadcn install.",

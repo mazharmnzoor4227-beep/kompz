@@ -1,13 +1,11 @@
 "use client";
 
-import { ArrowRight } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "use-intl";
 import { useState } from "react";
 import { Tabs, TabsList, TabsTrigger } from "@/components/motion/tabs";
 import { EASE_OUT } from "@/lib/ease";
 import { cn } from "@/lib/utils";
-import { LandingButton } from "./landing-button";
 import { LiveTile } from "./live-tile";
 import { SectionHeading } from "./section-heading";
 import { WALL_TAGS, type WallTag, type WallTile } from "./wall-picks";
@@ -38,12 +36,7 @@ export function LiveWall({ tiles, className }: { tiles: WallTile[]; className?: 
         id="landing-wall"
         title={t("title")}
         muted={t("titleMuted")}
-        action={
-          <LandingButton href="/components/motion" variant="outline">
-            {t("browseAll")}
-            <ArrowRight aria-hidden="true" />
-          </LandingButton>
-        }
+        action={null}
       />
 
       <Tabs value={filter} onValueChange={setFilter} variant="pill">

@@ -1,7 +1,7 @@
 {
   "hero": {
-    "headline": "Animated components for React and React Native",
-    "subtitle": "Copy-paste components built with Framer Motion and Tailwind CSS. Install one with the shadcn CLI and the source is yours.",
+    "headline": "Motion components that feel finished.",
+    "subtitle": "Copy-paste React and React Native source, built with springs, Tailwind CSS and a live preview on every page.",
     "browseComponents": "Browse components",
     "explorePro": "Explore Pro",
     "opensInNewTab": "(opens in a new tab)",

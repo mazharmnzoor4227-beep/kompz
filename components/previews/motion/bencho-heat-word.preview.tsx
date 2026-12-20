@@ -1,0 +1,9 @@
+"use client";
+import { HeatWord } from "@/components/motion/bencho-heat-word";
+export function BenchoHeatWordPreview() {
+  return (
+    <div style={{ display: "grid", placeItems: "center", width: "100%" }}>
+      <HeatWord />
+    </div>
+  );
+}

@@ -1,0 +1,9 @@
+"use client";
+import { Tower } from "@/components/motion/bencho-todo-tower";
+export function BenchoTodoTowerPreview() {
+  return (
+    <div style={{ display: "grid", placeItems: "center", width: "100%" }}>
+      <Tower />
+    </div>
+  );
+}

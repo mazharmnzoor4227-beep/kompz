@@ -13,6 +13,11 @@ export const changelogEntries: ChangelogEntry[] = [
     "items": [
       {
         "type": "new",
+        "text": "Round 2 adds 52 components: remaining Arc UI, bencho.dev and EvilCharts free MIT items, plus Kompz Originals with a Customize panel. The home hero now has one Browse components action, and preview boxes show the component on a clean theme surface.",
+        "href": "/components/motion"
+      },
+      {
+        "type": "new",
         "text": "30 more exact affectUI components: Date Picker, Filter Menu, Form Field, Kbd, Resizable, Scroll Area, Separator, Text Area, Time Picker and illustrations in Components; Hover Card in Micro Interactions; Profile Menu and Tips Panel in Blocks; Agent Team, Enrichment Orbit, Ghosted Chat, Lead Sourcing, Model Orbit, Model Wheel and Team Invite in AI Agents. Each page credits affectUI (MIT).",
         "href": "/components/motion"
       },

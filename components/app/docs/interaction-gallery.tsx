@@ -70,6 +70,12 @@ const CARDS: Record<string, { kind: Exclude<Filter, "all">; height: string }> = 
   "resend-button": { kind: "feedback", height: "h-48" },
   "pin-button": { kind: "tap", height: "h-64" },
   "back-to-top": { kind: "feedback", height: "h-72" },
+  "arc-icon-morph": { kind: "tap", height: "h-48" },
+  "arc-swipe-actions": { kind: "feedback", height: "h-56" },
+  "arc-confirm-morph": { kind: "tap", height: "h-48" },
+  "bencho-slide-confirm": { kind: "tap", height: "h-48" },
+  "komp-heart-burst": { kind: "tap", height: "h-48" },
+  "hover-card": { kind: "feedback", height: "h-56" },
 };
 
 /**
