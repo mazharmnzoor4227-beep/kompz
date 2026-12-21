@@ -1889,4 +1889,52 @@ export const componentSeo: Record<string, ComponentSeo> = {
     title: "React Notes App",
     description: "Free Kompz Original React Notes App. Live preview, copy-paste source and shadcn install.",
   },
+  "editorial-split-hero": {
+    title: "React Editorial Split Hero",
+    description: "Free Kompz Original React Editorial Split Hero. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "island-navbar": {
+    title: "React Island Navbar",
+    description: "Free Kompz Original React Island Navbar. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "spotlight-bento": {
+    title: "React Spotlight Bento",
+    description: "Free Kompz Original React Spotlight Bento. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "odometer-pricing": {
+    title: "React Odometer Pricing",
+    description: "Free Kompz Original React Odometer Pricing. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "milestone-timeline": {
+    title: "React Milestone Timeline",
+    description: "Free Kompz Original React Milestone Timeline. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "physics-card-deck": {
+    title: "React Physics Card Deck",
+    description: "Free Kompz Original React Physics Card Deck. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "magnification-dock": {
+    title: "React Magnification Dock",
+    description: "Free Kompz Original React Magnification Dock. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "glass-command-palette": {
+    title: "React Glass Command Palette",
+    description: "Free Kompz Original React Glass Command Palette. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "holographic-foil-card": {
+    title: "React Holographic Foil Card",
+    description: "Free Kompz Original React Holographic Foil Card. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "detent-sheet": {
+    title: "React Detent Sheet",
+    description: "Free Kompz Original React Detent Sheet. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "morph-audio-player": {
+    title: "React Morph Audio Player",
+    description: "Free Kompz Original React Morph Audio Player. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
+  "spring-control-suite": {
+    title: "React Spring Control Suite",
+    description: "Free Kompz Original React Spring Control Suite. Live preview, Customize panel, copy-paste source and shadcn install.",
+  },
 };
