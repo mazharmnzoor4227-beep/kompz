@@ -59,7 +59,7 @@ export function CenterMorphModalPreview() {
             </div>
 
             <a
-              href="/templates"
+              href="/components"
               target="_blank"
               rel="noreferrer"
               className="mt-7 inline-flex h-11 w-full items-center justify-center gap-2 rounded-full bg-primary px-5 text-sm font-medium text-primary-foreground press focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"

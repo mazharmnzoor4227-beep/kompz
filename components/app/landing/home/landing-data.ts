@@ -44,6 +44,6 @@ export function newEntries(source: CategoryEntry[]): (LandingEntry & { previewKe
 export const WEB_COUNT = INSTALLABLE_COUNT;
 export const NATIVE_COUNT = summary.variants;
 
-export const PRO_URL = (_content: string) => "/templates";
+export const PRO_URL = (_content: string) => "/components";
 
 export const SPONSORS: { name: string; domain: string; icon: string }[] = [];

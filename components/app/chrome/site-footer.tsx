@@ -99,7 +99,6 @@ export function SiteFooter() {
       title: t("footer.columns.kompz"),
       links: [
         { href: "/about", label: t("footer.about") },
-        { href: "/templates", label: "Templates" },
         { href: "/hero-sections", label: "Hero Sections" },
         { href: "/icons", label: "Icons" },
         { href: "/playground", label: t("header.playground") },

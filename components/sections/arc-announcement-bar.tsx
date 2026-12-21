@@ -9,7 +9,7 @@ export interface ArcAnnouncementBarProps {
 }
 
 const messages = [
-  { id: "launch", message: "Round 3 templates and heroes are live.", action: { label: "Browse", href: "/templates" } },
+  { id: "launch", message: "Round 3 heroes and sections are live.", action: { label: "Browse", href: "/hero-sections" } },
   { id: "kits", message: "App UI kits now switch tabs inside a phone frame.", action: { label: "Open kits", href: "/app-kits" } },
 ];
 

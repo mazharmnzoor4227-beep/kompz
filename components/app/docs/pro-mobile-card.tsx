@@ -9,7 +9,7 @@ import { sale, saleProUrl, useSaleLive } from "@/components/app/sale";
 const PRO_MOBILE_PRICE_USD = 149;
 
 const PRO_MOBILE_URL =
-  "/templates";
+  "/components";
 
 /** Sidebar promo on React Native pages for Kompz Premium for mobile. */
 export function ProMobileCard() {

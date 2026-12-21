@@ -13,8 +13,8 @@ export const changelogEntries: ChangelogEntry[] = [
     "items": [
       {
         "type": "new",
-        "text": "Round 3 adds live website templates, hero sections, page sections and app UI kits. Each item has a live preview, Copy Code, Copy Prompt, and a source line. Kompz Originals also have a Customize panel.",
-        "href": "/templates"
+        "text": "Round 3 adds hero sections, page sections and app UI kits. Each item has a live preview, Copy Code, Copy Prompt, and a source line. Kompz Originals also have a Customize panel.",
+        "href": "/hero-sections"
       }
     ]
   },

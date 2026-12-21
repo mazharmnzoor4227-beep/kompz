@@ -51,8 +51,6 @@ import { Route as SiteSectionsIndexRouteImport } from './routes/_site/sections/i
 import { Route as SiteSectionsSlugRouteImport } from './routes/_site/sections/$slug'
 import { Route as SiteSoundsIndexRouteImport } from './routes/_site/sounds/index'
 import { Route as SiteSoundsSlugRouteImport } from './routes/_site/sounds/$slug'
-import { Route as SiteTemplatesIndexRouteImport } from './routes/_site/templates/index'
-import { Route as SiteTemplatesSlugRouteImport } from './routes/_site/templates/$slug'
 import { Route as SiteCasinoSlugIndexRouteImport } from './routes/_site/casino/$slug/index'
 import { Route as SiteCasinoSlugVariantRouteImport } from './routes/_site/casino/$slug/$variant'
 import { Route as SiteComponentsCategoryIndexRouteImport } from './routes/_site/components/$category/index'
@@ -270,16 +268,6 @@ const SiteSoundsSlugRoute = SiteSoundsSlugRouteImport.update({
   path: '/sounds/$slug',
   getParentRoute: () => SiteRouteRoute,
 } as any)
-const SiteTemplatesIndexRoute = SiteTemplatesIndexRouteImport.update({
-  id: '/templates/',
-  path: '/templates/',
-  getParentRoute: () => SiteRouteRoute,
-} as any)
-const SiteTemplatesSlugRoute = SiteTemplatesSlugRouteImport.update({
-  id: '/templates/$slug',
-  path: '/templates/$slug',
-  getParentRoute: () => SiteRouteRoute,
-} as any)
 const SiteCasinoSlugIndexRoute = SiteCasinoSlugIndexRouteImport.update({
   id: '/casino/$slug/',
   path: '/casino/$slug/',
@@ -339,7 +327,6 @@ export interface FileRoutesByFullPath {
   '/react-native/$slug': typeof SiteReactNativeSlugRoute
   '/sections/$slug': typeof SiteSectionsSlugRoute
   '/sounds/$slug': typeof SiteSoundsSlugRoute
-  '/templates/$slug': typeof SiteTemplatesSlugRoute
   '/alternatives/': typeof SiteAlternativesIndexRoute
   '/app-kits/': typeof SiteAppKitsIndexRoute
   '/blog/': typeof SiteBlogIndexRoute
@@ -352,7 +339,6 @@ export interface FileRoutesByFullPath {
   '/react-native/': typeof SiteReactNativeIndexRoute
   '/sections/': typeof SiteSectionsIndexRoute
   '/sounds/': typeof SiteSoundsIndexRoute
-  '/templates/': typeof SiteTemplatesIndexRoute
   '/casino/$slug/$variant': typeof SiteCasinoSlugVariantRoute
   '/casino/$slug/': typeof SiteCasinoSlugIndexRoute
   '/components/$category/': typeof SiteComponentsCategoryIndexRoute
@@ -389,7 +375,6 @@ export interface FileRoutesByTo {
   '/react-native/$slug': typeof SiteReactNativeSlugRoute
   '/sections/$slug': typeof SiteSectionsSlugRoute
   '/sounds/$slug': typeof SiteSoundsSlugRoute
-  '/templates/$slug': typeof SiteTemplatesSlugRoute
   '/alternatives': typeof SiteAlternativesIndexRoute
   '/app-kits': typeof SiteAppKitsIndexRoute
   '/blog': typeof SiteBlogIndexRoute
@@ -402,7 +387,6 @@ export interface FileRoutesByTo {
   '/react-native': typeof SiteReactNativeIndexRoute
   '/sections': typeof SiteSectionsIndexRoute
   '/sounds': typeof SiteSoundsIndexRoute
-  '/templates': typeof SiteTemplatesIndexRoute
   '/casino/$slug/$variant': typeof SiteCasinoSlugVariantRoute
   '/casino/$slug': typeof SiteCasinoSlugIndexRoute
   '/components/$category': typeof SiteComponentsCategoryIndexRoute
@@ -441,7 +425,6 @@ export interface FileRoutesById {
   '/_site/react-native/$slug': typeof SiteReactNativeSlugRoute
   '/_site/sections/$slug': typeof SiteSectionsSlugRoute
   '/_site/sounds/$slug': typeof SiteSoundsSlugRoute
-  '/_site/templates/$slug': typeof SiteTemplatesSlugRoute
   '/_site/alternatives/': typeof SiteAlternativesIndexRoute
   '/_site/app-kits/': typeof SiteAppKitsIndexRoute
   '/_site/blog/': typeof SiteBlogIndexRoute
@@ -454,7 +437,6 @@ export interface FileRoutesById {
   '/_site/react-native/': typeof SiteReactNativeIndexRoute
   '/_site/sections/': typeof SiteSectionsIndexRoute
   '/_site/sounds/': typeof SiteSoundsIndexRoute
-  '/_site/templates/': typeof SiteTemplatesIndexRoute
   '/_site/casino/$slug/$variant': typeof SiteCasinoSlugVariantRoute
   '/_site/casino/$slug/': typeof SiteCasinoSlugIndexRoute
   '/_site/components/$category/': typeof SiteComponentsCategoryIndexRoute
@@ -493,7 +475,6 @@ export interface FileRouteTypes {
     | '/react-native/$slug'
     | '/sections/$slug'
     | '/sounds/$slug'
-    | '/templates/$slug'
     | '/alternatives/'
     | '/app-kits/'
     | '/blog/'
@@ -506,7 +487,6 @@ export interface FileRouteTypes {
     | '/react-native/'
     | '/sections/'
     | '/sounds/'
-    | '/templates/'
     | '/casino/$slug/$variant'
     | '/casino/$slug/'
     | '/components/$category/'
@@ -543,7 +523,6 @@ export interface FileRouteTypes {
     | '/react-native/$slug'
     | '/sections/$slug'
     | '/sounds/$slug'
-    | '/templates/$slug'
     | '/alternatives'
     | '/app-kits'
     | '/blog'
@@ -556,7 +535,6 @@ export interface FileRouteTypes {
     | '/react-native'
     | '/sections'
     | '/sounds'
-    | '/templates'
     | '/casino/$slug/$variant'
     | '/casino/$slug'
     | '/components/$category'
@@ -594,7 +572,6 @@ export interface FileRouteTypes {
     | '/_site/react-native/$slug'
     | '/_site/sections/$slug'
     | '/_site/sounds/$slug'
-    | '/_site/templates/$slug'
     | '/_site/alternatives/'
     | '/_site/app-kits/'
     | '/_site/blog/'
@@ -607,7 +584,6 @@ export interface FileRouteTypes {
     | '/_site/react-native/'
     | '/_site/sections/'
     | '/_site/sounds/'
-    | '/_site/templates/'
     | '/_site/casino/$slug/$variant'
     | '/_site/casino/$slug/'
     | '/_site/components/$category/'
@@ -915,20 +891,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteSoundsSlugRouteImport
       parentRoute: typeof SiteRouteRoute
     }
-    '/_site/templates/': {
-      id: '/_site/templates/'
-      path: '/templates'
-      fullPath: '/templates/'
-      preLoaderRoute: typeof SiteTemplatesIndexRouteImport
-      parentRoute: typeof SiteRouteRoute
-    }
-    '/_site/templates/$slug': {
-      id: '/_site/templates/$slug'
-      path: '/templates/$slug'
-      fullPath: '/templates/$slug'
-      preLoaderRoute: typeof SiteTemplatesSlugRouteImport
-      parentRoute: typeof SiteRouteRoute
-    }
     '/_site/casino/$slug/': {
       id: '/_site/casino/$slug/'
       path: '/casino/$slug'
@@ -997,7 +959,6 @@ interface SiteRouteRouteChildren {
   SiteReactNativeSlugRoute: typeof SiteReactNativeSlugRoute
   SiteSectionsSlugRoute: typeof SiteSectionsSlugRoute
   SiteSoundsSlugRoute: typeof SiteSoundsSlugRoute
-  SiteTemplatesSlugRoute: typeof SiteTemplatesSlugRoute
   SiteAlternativesIndexRoute: typeof SiteAlternativesIndexRoute
   SiteAppKitsIndexRoute: typeof SiteAppKitsIndexRoute
   SiteBlogIndexRoute: typeof SiteBlogIndexRoute
@@ -1010,7 +971,6 @@ interface SiteRouteRouteChildren {
   SiteReactNativeIndexRoute: typeof SiteReactNativeIndexRoute
   SiteSectionsIndexRoute: typeof SiteSectionsIndexRoute
   SiteSoundsIndexRoute: typeof SiteSoundsIndexRoute
-  SiteTemplatesIndexRoute: typeof SiteTemplatesIndexRoute
   SiteCasinoSlugVariantRoute: typeof SiteCasinoSlugVariantRoute
   SiteCasinoSlugIndexRoute: typeof SiteCasinoSlugIndexRoute
   SiteComponentsCategoryIndexRoute: typeof SiteComponentsCategoryIndexRoute
@@ -1048,7 +1008,6 @@ const SiteRouteRouteChildren: SiteRouteRouteChildren = {
   SiteReactNativeSlugRoute: SiteReactNativeSlugRoute,
   SiteSectionsSlugRoute: SiteSectionsSlugRoute,
   SiteSoundsSlugRoute: SiteSoundsSlugRoute,
-  SiteTemplatesSlugRoute: SiteTemplatesSlugRoute,
   SiteAlternativesIndexRoute: SiteAlternativesIndexRoute,
   SiteAppKitsIndexRoute: SiteAppKitsIndexRoute,
   SiteBlogIndexRoute: SiteBlogIndexRoute,
@@ -1061,7 +1020,6 @@ const SiteRouteRouteChildren: SiteRouteRouteChildren = {
   SiteReactNativeIndexRoute: SiteReactNativeIndexRoute,
   SiteSectionsIndexRoute: SiteSectionsIndexRoute,
   SiteSoundsIndexRoute: SiteSoundsIndexRoute,
-  SiteTemplatesIndexRoute: SiteTemplatesIndexRoute,
   SiteCasinoSlugVariantRoute: SiteCasinoSlugVariantRoute,
   SiteCasinoSlugIndexRoute: SiteCasinoSlugIndexRoute,
   SiteComponentsCategoryIndexRoute: SiteComponentsCategoryIndexRoute,

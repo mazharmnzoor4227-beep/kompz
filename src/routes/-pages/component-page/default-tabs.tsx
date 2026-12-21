@@ -25,7 +25,7 @@ export function DefaultTabs({
 }) {
   const t = useTranslations("Docs.component");
   const Preview = getPreview(category, slug);
-  const framed = ["templates", "hero-sections", "sections", "app-kits"].includes(category);
+  const framed = ["hero-sections", "sections", "app-kits"].includes(category);
   const preview = Preview ? framed ? <ViewportToggle><Preview /></ViewportToggle> : <Preview /> : null;
   const body = (
     <section id="preview" className="mt-12 scroll-mt-24">

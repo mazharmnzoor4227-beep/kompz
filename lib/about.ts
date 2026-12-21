@@ -8,7 +8,7 @@ export const ABOUT_PATH = "/about";
 const ABOUT_LINKS = {
   github: "https://instagram.com/mazhar_ansari34",
   native: "https://instagram.com/mazhar_ansari34",
-  pro: "/templates",
+  pro: "/components",
   x: "https://instagram.com/mazhar_ansari34",
 } as const;
 

@@ -104,13 +104,6 @@ export function HeaderNav({ pathname }: { pathname: string }) {
         },
         {
           kind: "link",
-          id: "templates",
-          label: "Templates",
-          href: "/templates",
-          active: within(pathname, "/templates"),
-        },
-        {
-          kind: "link",
           id: "icons",
           label: "Icons",
           href: "/icons",

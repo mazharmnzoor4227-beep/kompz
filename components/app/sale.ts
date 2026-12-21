@@ -31,7 +31,7 @@ export const sale = {
  */
 export function saleProUrl(content: string, path = "/#pricing") {
   const [pathname, hash = ""] = path.split("#");
-  return hash ? `/templates#${hash}` : "/templates";
+  return hash ? `/components#${hash}` : "/components";
 }
 
 /** "$249" for whole dollars, "$199.20" otherwise. */

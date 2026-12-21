@@ -77,7 +77,6 @@ export function MobileNav() {
     ...(platformSwitch
       ? []
       : [{ href: NATIVE_PATH, label: "React Native", active: isNativePath(pathname) }]),
-    { href: "/templates", label: "Templates", active: pathname.startsWith("/templates") },
     { href: "/hero-sections", label: "Hero Sections", active: pathname.startsWith("/hero-sections") },
     { href: "/icons", label: "Icons", active: pathname.startsWith("/icons") },
     { href: "/playground", label: t("header.playground"), active: pathname.startsWith("/playground") },

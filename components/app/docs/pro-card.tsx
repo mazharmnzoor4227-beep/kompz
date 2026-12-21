@@ -9,7 +9,7 @@ import { formatUsd, sale, saleProUrl, useSaleLive } from "@/components/app/sale"
 export const PRO_BUNDLE_PRICE_USD = 249;
 
 const PRO_URL =
-  "/templates";
+  "/components";
 
 export function ProCard() {
   const t = useTranslations("Docs.proCard");

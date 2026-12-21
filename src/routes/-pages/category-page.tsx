@@ -24,7 +24,6 @@ const CONTENT_KEYS = [
   "micro-interactions",
   "sounds",
   "agents",
-  "templates",
   "hero-sections",
   "sections",
   "app-kits",
@@ -169,7 +168,7 @@ const TALL_GRID_CLASS =
 export function CategoryPage({ data }: { data: CategoryPageData }) {
   const t = useTranslations("Docs.category");
   const { slug, contentKey: key, newComponents, components, agentGroups } = data;
-  const grid = ["templates", "hero-sections", "sections", "app-kits"].includes(slug) ? TALL_GRID_CLASS : GRID_CLASS;
+  const grid = ["hero-sections", "sections", "app-kits"].includes(slug) ? TALL_GRID_CLASS : GRID_CLASS;
 
   // The gallery has its own layout: a narrower centred column with a
   // centred heading and one line under it. No breadcrumb, and no platform
