@@ -15,6 +15,11 @@ export const changelogEntries: ChangelogEntry[] = [
         "type": "new",
         "text": "Round 3 adds hero sections, page sections and app UI kits. Each item has a live preview, Copy Code, Copy Prompt, and a source line. Kompz Originals also have a Customize panel.",
         "href": "/hero-sections"
+      },
+      {
+        "type": "new",
+        "text": "Twelve distinct Kompz Originals: Island Navbar, Editorial Split Hero, Spotlight Bento, Physics Card Deck, Odometer Pricing, Magnification Dock, Glass Command Palette, Milestone Timeline, Holographic Foil Card, Detent Sheet, Morph Audio Player and Spring Control Suite.",
+        "href": "/components/motion"
       }
     ]
   },
