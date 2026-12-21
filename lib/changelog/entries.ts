@@ -8,6 +8,17 @@ import type { ChangelogEntry } from "@/lib/changelog/types";
  */
 export const changelogEntries: ChangelogEntry[] = [
   {
+    "date": "2026-12-21",
+    "title": "Templates, heroes, sections and app kits",
+    "items": [
+      {
+        "type": "new",
+        "text": "Round 3 adds live website templates, hero sections, page sections and app UI kits. Each item has a live preview, Copy Code, Copy Prompt, and a source line. Kompz Originals also have a Customize panel.",
+        "href": "/templates"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "title": "Saved sources, category-wise",
     "items": [

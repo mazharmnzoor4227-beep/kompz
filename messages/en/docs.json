@@ -59,6 +59,30 @@
       "description": "Build clear, responsive AI experiences with open-source React components for agent reasoning, progress, tool activity, and conversation states.",
       "allLabel": "All agent components"
     },
+    "templates": {
+      "title": "Website Templates - Live React Landing Pages",
+      "heading": "Website templates",
+      "description": "Full multi-section landing and product pages with a live preview, copy prompt and standalone source.",
+      "allLabel": "All templates"
+    },
+    "hero-sections": {
+      "title": "Animated React Hero Sections",
+      "heading": "Hero sections",
+      "description": "Animated hero sections with a live preview, copy prompt and standalone source.",
+      "allLabel": "All hero sections"
+    },
+    "sections": {
+      "title": "Animated React Page Sections",
+      "heading": "Sections",
+      "description": "Navbars, pricing, proof, forms and other page sections with a live preview and copyable source.",
+      "allLabel": "All sections"
+    },
+    "app-kits": {
+      "title": "App UI Kits - Mobile and Dashboard Screens",
+      "heading": "App UI kits",
+      "description": "Mobile app and dashboard screens in a frame, with tabs that switch and a live preview.",
+      "allLabel": "All app UI kits"
+    },
     "agentGroups": {
       "conversation": {
         "title": "Conversation components",
@@ -115,6 +139,12 @@
     "customizeRadius": "Radius",
     "customizeSpeed": "Speed",
     "customizeText": "Text",
+    "customizeDensity": "Density",
+    "customizeTheme": "Theme",
+    "customizeLight": "Light",
+    "customizeDark": "Dark",
+    "phoneView": "Phone",
+    "desktopView": "Desktop",
     "copyPrompt": "Copy prompt"
   },
   "install": {

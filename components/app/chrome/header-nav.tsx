@@ -125,6 +125,20 @@ export function HeaderNav({ pathname }: { pathname: string }) {
         },
         {
           kind: "link",
+          id: "sections",
+          label: "Sections",
+          href: "/sections",
+          active: within(pathname, "/sections"),
+        },
+        {
+          kind: "link",
+          id: "app-kits",
+          label: "App UI Kits",
+          href: "/app-kits",
+          active: within(pathname, "/app-kits"),
+        },
+        {
+          kind: "link",
           id: "react-native",
           label: t("reactNative"),
           href: NATIVE_PATH,
