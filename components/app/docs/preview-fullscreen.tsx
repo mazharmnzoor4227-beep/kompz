@@ -184,8 +184,9 @@ export function PreviewExpandStage({
       data-expanded={expanded || undefined}
       className={cn(
         className,
-        expanded &&
-          "fixed inset-0 z-[100] min-h-0 overflow-auto bg-background p-6 py-16",
+        expanded
+          ? "fixed inset-0 z-[100] min-h-0 overflow-auto bg-background p-6 py-16"
+          : "overflow-clip [transform:translateZ(0)]",
       )}
     >
       {expanded ? (
