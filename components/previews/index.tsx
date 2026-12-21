@@ -1405,6 +1405,453 @@ export const previews: Record<string, ComponentType> = {
   "motion/loader": dynamic(() =>
     import("./motion/loader.preview").then((m) => m.LoaderPreview),
   ),
+  "templates/tpl-clawora-beauty": dynamic(() =>
+    import("./templates/tpl-clawora-beauty.preview").then((m) => m.TplClaworaBeautyPreview),
+  ),
+  "templates/tpl-mens-fashion": dynamic(() =>
+    import("./templates/tpl-mens-fashion.preview").then((m) => m.TplMensFashionPreview),
+  ),
+  "templates/tpl-whitening-plus": dynamic(() =>
+    import("./templates/tpl-whitening-plus.preview").then((m) => m.TplWhiteningPlusPreview),
+  ),
+  "templates/tpl-portfolio": dynamic(() =>
+    import("./templates/tpl-portfolio.preview").then((m) => m.TplPortfolioPreview),
+  ),
+  "templates/tpl-saas-landing": dynamic(() =>
+    import("./templates/tpl-saas-landing.preview").then((m) => m.TplSaasLandingPreview),
+  ),
+  "templates/tpl-ai-agent-landing": dynamic(() =>
+    import("./templates/tpl-ai-agent-landing.preview").then((m) => m.TplAiAgentLandingPreview),
+  ),
+  "templates/tpl-dashboard-starter": dynamic(() =>
+    import("./templates/tpl-dashboard-starter.preview").then((m) => m.TplDashboardStarterPreview),
+  ),
+  "templates/tpl-chat-app": dynamic(() =>
+    import("./templates/tpl-chat-app.preview").then((m) => m.TplChatAppPreview),
+  ),
+  "templates/tpl-restaurant": dynamic(() =>
+    import("./templates/tpl-restaurant.preview").then((m) => m.TplRestaurantPreview),
+  ),
+  "templates/tpl-agency": dynamic(() =>
+    import("./templates/tpl-agency.preview").then((m) => m.TplAgencyPreview),
+  ),
+  "templates/tpl-gym": dynamic(() =>
+    import("./templates/tpl-gym.preview").then((m) => m.TplGymPreview),
+  ),
+  "templates/tpl-real-estate": dynamic(() =>
+    import("./templates/tpl-real-estate.preview").then((m) => m.TplRealEstatePreview),
+  ),
+  "templates/tpl-clothing-store": dynamic(() =>
+    import("./templates/tpl-clothing-store.preview").then((m) => m.TplClothingStorePreview),
+  ),
+  "templates/tpl-course-platform": dynamic(() =>
+    import("./templates/tpl-course-platform.preview").then((m) => m.TplCoursePlatformPreview),
+  ),
+  "templates/tpl-ai-chat-product": dynamic(() =>
+    import("./templates/tpl-ai-chat-product.preview").then((m) => m.TplAiChatProductPreview),
+  ),
+  "templates/tpl-photographer": dynamic(() =>
+    import("./templates/tpl-photographer.preview").then((m) => m.TplPhotographerPreview),
+  ),
+  "templates/tpl-food-delivery": dynamic(() =>
+    import("./templates/tpl-food-delivery.preview").then((m) => m.TplFoodDeliveryPreview),
+  ),
+  "templates/tpl-saas-dashboard": dynamic(() =>
+    import("./templates/tpl-saas-dashboard.preview").then((m) => m.TplSaasDashboardPreview),
+  ),
+  "templates/tpl-fintech-bank": dynamic(() =>
+    import("./templates/tpl-fintech-bank.preview").then((m) => m.TplFintechBankPreview),
+  ),
+  "templates/tpl-clinic": dynamic(() =>
+    import("./templates/tpl-clinic.preview").then((m) => m.TplClinicPreview),
+  ),
+  "templates/tpl-hotel": dynamic(() =>
+    import("./templates/tpl-hotel.preview").then((m) => m.TplHotelPreview),
+  ),
+  "templates/tpl-music-artist": dynamic(() =>
+    import("./templates/tpl-music-artist.preview").then((m) => m.TplMusicArtistPreview),
+  ),
+  "templates/tpl-gaming": dynamic(() =>
+    import("./templates/tpl-gaming.preview").then((m) => m.TplGamingPreview),
+  ),
+  "templates/tpl-crypto": dynamic(() =>
+    import("./templates/tpl-crypto.preview").then((m) => m.TplCryptoPreview),
+  ),
+  "templates/tpl-mobile-app": dynamic(() =>
+    import("./templates/tpl-mobile-app.preview").then((m) => m.TplMobileAppPreview),
+  ),
+  "templates/tpl-newsletter": dynamic(() =>
+    import("./templates/tpl-newsletter.preview").then((m) => m.TplNewsletterPreview),
+  ),
+  "templates/tpl-conference": dynamic(() =>
+    import("./templates/tpl-conference.preview").then((m) => m.TplConferencePreview),
+  ),
+  "templates/tpl-architecture": dynamic(() =>
+    import("./templates/tpl-architecture.preview").then((m) => m.TplArchitecturePreview),
+  ),
+  "templates/tpl-law": dynamic(() =>
+    import("./templates/tpl-law.preview").then((m) => m.TplLawPreview),
+  ),
+  "templates/tpl-charity": dynamic(() =>
+    import("./templates/tpl-charity.preview").then((m) => m.TplCharityPreview),
+  ),
+  "templates/tpl-job-board": dynamic(() =>
+    import("./templates/tpl-job-board.preview").then((m) => m.TplJobBoardPreview),
+  ),
+  "templates/tpl-marketplace": dynamic(() =>
+    import("./templates/tpl-marketplace.preview").then((m) => m.TplMarketplacePreview),
+  ),
+  "templates/tpl-podcast": dynamic(() =>
+    import("./templates/tpl-podcast.preview").then((m) => m.TplPodcastPreview),
+  ),
+  "templates/tpl-devtools": dynamic(() =>
+    import("./templates/tpl-devtools.preview").then((m) => m.TplDevtoolsPreview),
+  ),
+  "templates/tpl-security": dynamic(() =>
+    import("./templates/tpl-security.preview").then((m) => m.TplSecurityPreview),
+  ),
+  "templates/tpl-logistics": dynamic(() =>
+    import("./templates/tpl-logistics.preview").then((m) => m.TplLogisticsPreview),
+  ),
+  "templates/tpl-wedding": dynamic(() =>
+    import("./templates/tpl-wedding.preview").then((m) => m.TplWeddingPreview),
+  ),
+  "templates/tpl-cafe": dynamic(() =>
+    import("./templates/tpl-cafe.preview").then((m) => m.TplCafePreview),
+  ),
+  "templates/tpl-ai-product": dynamic(() =>
+    import("./templates/tpl-ai-product.preview").then((m) => m.TplAiProductPreview),
+  ),
+  "templates/tpl-ecommerce": dynamic(() =>
+    import("./templates/tpl-ecommerce.preview").then((m) => m.TplEcommercePreview),
+  ),
+  "templates/tpl-fitness-studio": dynamic(() =>
+    import("./templates/tpl-fitness-studio.preview").then((m) => m.TplFitnessStudioPreview),
+  ),
+  "templates/tpl-course-school": dynamic(() =>
+    import("./templates/tpl-course-school.preview").then((m) => m.TplCourseSchoolPreview),
+  ),
+  "templates/tpl-travel-desk": dynamic(() =>
+    import("./templates/tpl-travel-desk.preview").then((m) => m.TplTravelDeskPreview),
+  ),
+  "templates/tpl-photo-studio": dynamic(() =>
+    import("./templates/tpl-photo-studio.preview").then((m) => m.TplPhotoStudioPreview),
+  ),
+  "templates/tpl-fashion-house": dynamic(() =>
+    import("./templates/tpl-fashion-house.preview").then((m) => m.TplFashionHousePreview),
+  ),
+  "templates/tpl-admin-cloud": dynamic(() =>
+    import("./templates/tpl-admin-cloud.preview").then((m) => m.TplAdminCloudPreview),
+  ),
+  "templates/tpl-blog-journal": dynamic(() =>
+    import("./templates/tpl-blog-journal.preview").then((m) => m.TplBlogJournalPreview),
+  ),
+  "templates/tpl-saas-ops": dynamic(() =>
+    import("./templates/tpl-saas-ops.preview").then((m) => m.TplSaasOpsPreview),
+  ),
+  "templates/tpl-health-app-site": dynamic(() =>
+    import("./templates/tpl-health-app-site.preview").then((m) => m.TplHealthAppSitePreview),
+  ),
+  "templates/tpl-music-label": dynamic(() =>
+    import("./templates/tpl-music-label.preview").then((m) => m.TplMusicLabelPreview),
+  ),
+  "hero-sections/arc-hero-lumen": dynamic(() =>
+    import("./hero-sections/arc-hero-lumen.preview").then((m) => m.ArcHeroLumenPreview),
+  ),
+  "hero-sections/arc-hero-relay": dynamic(() =>
+    import("./hero-sections/arc-hero-relay.preview").then((m) => m.ArcHeroRelayPreview),
+  ),
+  "hero-sections/arc-hero-mesh": dynamic(() =>
+    import("./hero-sections/arc-hero-mesh.preview").then((m) => m.ArcHeroMeshPreview),
+  ),
+  "hero-sections/hero-gradient-mesh": dynamic(() =>
+    import("./hero-sections/hero-gradient-mesh.preview").then((m) => m.HeroGradientMeshPreview),
+  ),
+  "hero-sections/hero-grid-spotlight": dynamic(() =>
+    import("./hero-sections/hero-grid-spotlight.preview").then((m) => m.HeroGridSpotlightPreview),
+  ),
+  "hero-sections/hero-product-frame": dynamic(() =>
+    import("./hero-sections/hero-product-frame.preview").then((m) => m.HeroProductFramePreview),
+  ),
+  "hero-sections/hero-rotating-words": dynamic(() =>
+    import("./hero-sections/hero-rotating-words.preview").then((m) => m.HeroRotatingWordsPreview),
+  ),
+  "hero-sections/hero-video-stage": dynamic(() =>
+    import("./hero-sections/hero-video-stage.preview").then((m) => m.HeroVideoStagePreview),
+  ),
+  "hero-sections/hero-split-copy": dynamic(() =>
+    import("./hero-sections/hero-split-copy.preview").then((m) => m.HeroSplitCopyPreview),
+  ),
+  "hero-sections/hero-centred-minimal": dynamic(() =>
+    import("./hero-sections/hero-centred-minimal.preview").then((m) => m.HeroCentredMinimalPreview),
+  ),
+  "hero-sections/hero-bento": dynamic(() =>
+    import("./hero-sections/hero-bento.preview").then((m) => m.HeroBentoPreview),
+  ),
+  "hero-sections/hero-tilt-card": dynamic(() =>
+    import("./hero-sections/hero-tilt-card.preview").then((m) => m.HeroTiltCardPreview),
+  ),
+  "hero-sections/hero-marquee": dynamic(() =>
+    import("./hero-sections/hero-marquee.preview").then((m) => m.HeroMarqueePreview),
+  ),
+  "hero-sections/hero-search": dynamic(() =>
+    import("./hero-sections/hero-search.preview").then((m) => m.HeroSearchPreview),
+  ),
+  "hero-sections/hero-waitlist": dynamic(() =>
+    import("./hero-sections/hero-waitlist.preview").then((m) => m.HeroWaitlistPreview),
+  ),
+  "hero-sections/hero-app-store": dynamic(() =>
+    import("./hero-sections/hero-app-store.preview").then((m) => m.HeroAppStorePreview),
+  ),
+  "hero-sections/hero-dashboard": dynamic(() =>
+    import("./hero-sections/hero-dashboard.preview").then((m) => m.HeroDashboardPreview),
+  ),
+  "hero-sections/hero-testimonial": dynamic(() =>
+    import("./hero-sections/hero-testimonial.preview").then((m) => m.HeroTestimonialPreview),
+  ),
+  "hero-sections/hero-pricing": dynamic(() =>
+    import("./hero-sections/hero-pricing.preview").then((m) => m.HeroPricingPreview),
+  ),
+  "hero-sections/hero-countdown": dynamic(() =>
+    import("./hero-sections/hero-countdown.preview").then((m) => m.HeroCountdownPreview),
+  ),
+  "hero-sections/hero-voice": dynamic(() =>
+    import("./hero-sections/hero-voice.preview").then((m) => m.HeroVoicePreview),
+  ),
+  "hero-sections/hero-terminal": dynamic(() =>
+    import("./hero-sections/hero-terminal.preview").then((m) => m.HeroTerminalPreview),
+  ),
+  "hero-sections/hero-orbit": dynamic(() =>
+    import("./hero-sections/hero-orbit.preview").then((m) => m.HeroOrbitPreview),
+  ),
+  "hero-sections/hero-stack": dynamic(() =>
+    import("./hero-sections/hero-stack.preview").then((m) => m.HeroStackPreview),
+  ),
+  "hero-sections/hero-map": dynamic(() =>
+    import("./hero-sections/hero-map.preview").then((m) => m.HeroMapPreview),
+  ),
+  "hero-sections/hero-editorial": dynamic(() =>
+    import("./hero-sections/hero-editorial.preview").then((m) => m.HeroEditorialPreview),
+  ),
+  "hero-sections/hero-glass": dynamic(() =>
+    import("./hero-sections/hero-glass.preview").then((m) => m.HeroGlassPreview),
+  ),
+  "hero-sections/hero-command": dynamic(() =>
+    import("./hero-sections/hero-command.preview").then((m) => m.HeroCommandPreview),
+  ),
+  "sections/arc-faq-section": dynamic(() =>
+    import("./sections/arc-faq-section.preview").then((m) => m.ArcFaqSectionPreview),
+  ),
+  "sections/arc-stats-band": dynamic(() =>
+    import("./sections/arc-stats-band.preview").then((m) => m.ArcStatsBandPreview),
+  ),
+  "sections/arc-changelog-feed": dynamic(() =>
+    import("./sections/arc-changelog-feed.preview").then((m) => m.ArcChangelogFeedPreview),
+  ),
+  "sections/arc-contact-section": dynamic(() =>
+    import("./sections/arc-contact-section.preview").then((m) => m.ArcContactSectionPreview),
+  ),
+  "sections/arc-blog-grid": dynamic(() =>
+    import("./sections/arc-blog-grid.preview").then((m) => m.ArcBlogGridPreview),
+  ),
+  "sections/arc-site-header": dynamic(() =>
+    import("./sections/arc-site-header.preview").then((m) => m.ArcSiteHeaderPreview),
+  ),
+  "sections/arc-site-footer": dynamic(() =>
+    import("./sections/arc-site-footer.preview").then((m) => m.ArcSiteFooterPreview),
+  ),
+  "sections/arc-cta-section": dynamic(() =>
+    import("./sections/arc-cta-section.preview").then((m) => m.ArcCtaSectionPreview),
+  ),
+  "sections/arc-newsletter-signup": dynamic(() =>
+    import("./sections/arc-newsletter-signup.preview").then((m) => m.ArcNewsletterSignupPreview),
+  ),
+  "sections/arc-sign-in": dynamic(() =>
+    import("./sections/arc-sign-in.preview").then((m) => m.ArcSignInPreview),
+  ),
+  "sections/arc-login-centered": dynamic(() =>
+    import("./sections/arc-login-centered.preview").then((m) => m.ArcLoginCenteredPreview),
+  ),
+  "sections/arc-plan-comparison": dynamic(() =>
+    import("./sections/arc-plan-comparison.preview").then((m) => m.ArcPlanComparisonPreview),
+  ),
+  "sections/arc-empty-states": dynamic(() =>
+    import("./sections/arc-empty-states.preview").then((m) => m.ArcEmptyStatesPreview),
+  ),
+  "sections/arc-page-header": dynamic(() =>
+    import("./sections/arc-page-header.preview").then((m) => m.ArcPageHeaderPreview),
+  ),
+  "sections/arc-cookie-consent": dynamic(() =>
+    import("./sections/arc-cookie-consent.preview").then((m) => m.ArcCookieConsentPreview),
+  ),
+  "sections/arc-announcement-bar": dynamic(() =>
+    import("./sections/arc-announcement-bar.preview").then((m) => m.ArcAnnouncementBarPreview),
+  ),
+  "sections/arc-notification-center": dynamic(() =>
+    import("./sections/arc-notification-center.preview").then((m) => m.ArcNotificationCenterPreview),
+  ),
+  "sections/sec-navbar": dynamic(() =>
+    import("./sections/sec-navbar.preview").then((m) => m.SecNavbarPreview),
+  ),
+  "sections/sec-mega-menu": dynamic(() =>
+    import("./sections/sec-mega-menu.preview").then((m) => m.SecMegaMenuPreview),
+  ),
+  "sections/sec-feature-bento": dynamic(() =>
+    import("./sections/sec-feature-bento.preview").then((m) => m.SecFeatureBentoPreview),
+  ),
+  "sections/sec-pricing-toggle": dynamic(() =>
+    import("./sections/sec-pricing-toggle.preview").then((m) => m.SecPricingTogglePreview),
+  ),
+  "sections/sec-testimonial-wall": dynamic(() =>
+    import("./sections/sec-testimonial-wall.preview").then((m) => m.SecTestimonialWallPreview),
+  ),
+  "sections/sec-logo-cloud": dynamic(() =>
+    import("./sections/sec-logo-cloud.preview").then((m) => m.SecLogoCloudPreview),
+  ),
+  "sections/sec-stats-band": dynamic(() =>
+    import("./sections/sec-stats-band.preview").then((m) => m.SecStatsBandPreview),
+  ),
+  "sections/sec-faq": dynamic(() =>
+    import("./sections/sec-faq.preview").then((m) => m.SecFaqPreview),
+  ),
+  "sections/sec-cta-band": dynamic(() =>
+    import("./sections/sec-cta-band.preview").then((m) => m.SecCtaBandPreview),
+  ),
+  "sections/sec-footer": dynamic(() =>
+    import("./sections/sec-footer.preview").then((m) => m.SecFooterPreview),
+  ),
+  "sections/sec-comparison": dynamic(() =>
+    import("./sections/sec-comparison.preview").then((m) => m.SecComparisonPreview),
+  ),
+  "sections/sec-team": dynamic(() =>
+    import("./sections/sec-team.preview").then((m) => m.SecTeamPreview),
+  ),
+  "sections/sec-blog-grid": dynamic(() =>
+    import("./sections/sec-blog-grid.preview").then((m) => m.SecBlogGridPreview),
+  ),
+  "sections/sec-gallery": dynamic(() =>
+    import("./sections/sec-gallery.preview").then((m) => m.SecGalleryPreview),
+  ),
+  "sections/sec-contact": dynamic(() =>
+    import("./sections/sec-contact.preview").then((m) => m.SecContactPreview),
+  ),
+  "sections/sec-newsletter": dynamic(() =>
+    import("./sections/sec-newsletter.preview").then((m) => m.SecNewsletterPreview),
+  ),
+  "sections/sec-waitlist": dynamic(() =>
+    import("./sections/sec-waitlist.preview").then((m) => m.SecWaitlistPreview),
+  ),
+  "sections/sec-changelog": dynamic(() =>
+    import("./sections/sec-changelog.preview").then((m) => m.SecChangelogPreview),
+  ),
+  "sections/sec-roadmap": dynamic(() =>
+    import("./sections/sec-roadmap.preview").then((m) => m.SecRoadmapPreview),
+  ),
+  "sections/sec-integrations": dynamic(() =>
+    import("./sections/sec-integrations.preview").then((m) => m.SecIntegrationsPreview),
+  ),
+  "sections/sec-how-it-works": dynamic(() =>
+    import("./sections/sec-how-it-works.preview").then((m) => m.SecHowItWorksPreview),
+  ),
+  "sections/sec-onboarding": dynamic(() =>
+    import("./sections/sec-onboarding.preview").then((m) => m.SecOnboardingPreview),
+  ),
+  "sections/sec-auth-login": dynamic(() =>
+    import("./sections/sec-auth-login.preview").then((m) => m.SecAuthLoginPreview),
+  ),
+  "sections/sec-auth-signup": dynamic(() =>
+    import("./sections/sec-auth-signup.preview").then((m) => m.SecAuthSignupPreview),
+  ),
+  "sections/sec-settings": dynamic(() =>
+    import("./sections/sec-settings.preview").then((m) => m.SecSettingsPreview),
+  ),
+  "sections/sec-profile": dynamic(() =>
+    import("./sections/sec-profile.preview").then((m) => m.SecProfilePreview),
+  ),
+  "sections/sec-search-results": dynamic(() =>
+    import("./sections/sec-search-results.preview").then((m) => m.SecSearchResultsPreview),
+  ),
+  "sections/sec-empty-state": dynamic(() =>
+    import("./sections/sec-empty-state.preview").then((m) => m.SecEmptyStatePreview),
+  ),
+  "sections/sec-404": dynamic(() =>
+    import("./sections/sec-404.preview").then((m) => m.Sec404Preview),
+  ),
+  "sections/sec-cookie": dynamic(() =>
+    import("./sections/sec-cookie.preview").then((m) => m.SecCookiePreview),
+  ),
+  "sections/sec-banner": dynamic(() =>
+    import("./sections/sec-banner.preview").then((m) => m.SecBannerPreview),
+  ),
+  "sections/sec-command": dynamic(() =>
+    import("./sections/sec-command.preview").then((m) => m.SecCommandPreview),
+  ),
+  "app-kits/kit-chat": dynamic(() =>
+    import("./app-kits/kit-chat.preview").then((m) => m.KitChatPreview),
+  ),
+  "app-kits/kit-ai-assistant": dynamic(() =>
+    import("./app-kits/kit-ai-assistant.preview").then((m) => m.KitAiAssistantPreview),
+  ),
+  "app-kits/kit-banking": dynamic(() =>
+    import("./app-kits/kit-banking.preview").then((m) => m.KitBankingPreview),
+  ),
+  "app-kits/kit-food-delivery": dynamic(() =>
+    import("./app-kits/kit-food-delivery.preview").then((m) => m.KitFoodDeliveryPreview),
+  ),
+  "app-kits/kit-fitness": dynamic(() =>
+    import("./app-kits/kit-fitness.preview").then((m) => m.KitFitnessPreview),
+  ),
+  "app-kits/kit-music": dynamic(() =>
+    import("./app-kits/kit-music.preview").then((m) => m.KitMusicPreview),
+  ),
+  "app-kits/kit-photos": dynamic(() =>
+    import("./app-kits/kit-photos.preview").then((m) => m.KitPhotosPreview),
+  ),
+  "app-kits/kit-social": dynamic(() =>
+    import("./app-kits/kit-social.preview").then((m) => m.KitSocialPreview),
+  ),
+  "app-kits/kit-shop": dynamic(() =>
+    import("./app-kits/kit-shop.preview").then((m) => m.KitShopPreview),
+  ),
+  "app-kits/kit-travel": dynamic(() =>
+    import("./app-kits/kit-travel.preview").then((m) => m.KitTravelPreview),
+  ),
+  "app-kits/kit-health": dynamic(() =>
+    import("./app-kits/kit-health.preview").then((m) => m.KitHealthPreview),
+  ),
+  "app-kits/kit-finance-dash": dynamic(() =>
+    import("./app-kits/kit-finance-dash.preview").then((m) => m.KitFinanceDashPreview),
+  ),
+  "app-kits/kit-analytics": dynamic(() =>
+    import("./app-kits/kit-analytics.preview").then((m) => m.KitAnalyticsPreview),
+  ),
+  "app-kits/kit-crm": dynamic(() =>
+    import("./app-kits/kit-crm.preview").then((m) => m.KitCrmPreview),
+  ),
+  "app-kits/kit-projects": dynamic(() =>
+    import("./app-kits/kit-projects.preview").then((m) => m.KitProjectsPreview),
+  ),
+  "app-kits/kit-calendar": dynamic(() =>
+    import("./app-kits/kit-calendar.preview").then((m) => m.KitCalendarPreview),
+  ),
+  "app-kits/kit-mail": dynamic(() =>
+    import("./app-kits/kit-mail.preview").then((m) => m.KitMailPreview),
+  ),
+  "app-kits/kit-settings": dynamic(() =>
+    import("./app-kits/kit-settings.preview").then((m) => m.KitSettingsPreview),
+  ),
+  "app-kits/kit-onboarding": dynamic(() =>
+    import("./app-kits/kit-onboarding.preview").then((m) => m.KitOnboardingPreview),
+  ),
+  "app-kits/kit-paywall": dynamic(() =>
+    import("./app-kits/kit-paywall.preview").then((m) => m.KitPaywallPreview),
+  ),
+  "app-kits/kit-wallet": dynamic(() =>
+    import("./app-kits/kit-wallet.preview").then((m) => m.KitWalletPreview),
+  ),
+  "app-kits/kit-notes": dynamic(() =>
+    import("./app-kits/kit-notes.preview").then((m) => m.KitNotesPreview),
+  ),
 };
 
 export function getPreview(category: string, slug: string) {

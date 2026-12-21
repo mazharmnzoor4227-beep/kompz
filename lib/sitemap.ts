@@ -60,8 +60,6 @@ export function sitemap(): SitemapEntry[] {
     { url: `${SITE}/docs/native-setup`, lastModified: "2026-10-16", changeFrequency: "monthly", priority: 0.7 },
     { url: `${SITE}/docs/theme`, lastModified: "2026-11-24", changeFrequency: "monthly", priority: 0.6 },
     { url: `${SITE}/themes`, lastModified: "2026-11-24", changeFrequency: "monthly", priority: 0.7 },
-    { url: `${SITE}/templates`, changeFrequency: "weekly", priority: 0.9 },
-    { url: `${SITE}/hero-sections`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE}/icons`, changeFrequency: "weekly", priority: 0.9 },
     { url: `${SITE}/admin`, changeFrequency: "monthly", priority: 0.3 },
     { url: `${SITE}/about`, lastModified: "2026-12-13", changeFrequency: "monthly", priority: 0.6 },

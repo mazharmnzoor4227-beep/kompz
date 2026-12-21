@@ -65,6 +65,8 @@ function tagsForNew(category: string, slug: string): WallTag[] {
   if (category === "sounds") return ["sound"];
   if (category === "agents") return ["type"];
   if (category === "micro-interactions") return ["press"];
+  if (category === "templates" || category === "hero-sections" || category === "sections") return ["hover", "press"];
+  if (category === "app-kits") return ["press", "type"];
   return ["hover"];
 }
 

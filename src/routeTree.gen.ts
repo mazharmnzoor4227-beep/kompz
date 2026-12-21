@@ -17,17 +17,17 @@ import { Route as SiteAboutRouteImport } from './routes/_site/about'
 import { Route as SiteAdminRouteImport } from './routes/_site/admin'
 import { Route as SiteBrandRouteImport } from './routes/_site/brand'
 import { Route as SiteChangelogRouteImport } from './routes/_site/changelog'
-import { Route as SiteHeroSectionsRouteImport } from './routes/_site/hero-sections'
 import { Route as SiteIconsRouteImport } from './routes/_site/icons'
 import { Route as SitePlaygroundRouteImport } from './routes/_site/playground'
 import { Route as SitePrivacyRouteImport } from './routes/_site/privacy'
 import { Route as SiteRefundsRouteImport } from './routes/_site/refunds'
 import { Route as SiteSponsorsRouteImport } from './routes/_site/sponsors'
-import { Route as SiteTemplatesRouteImport } from './routes/_site/templates'
 import { Route as SiteTermsRouteImport } from './routes/_site/terms'
 import { Route as SiteThemesRouteImport } from './routes/_site/themes'
 import { Route as SiteAlternativesIndexRouteImport } from './routes/_site/alternatives/index'
 import { Route as SiteAlternativesSlugRouteImport } from './routes/_site/alternatives/$slug'
+import { Route as SiteAppKitsIndexRouteImport } from './routes/_site/app-kits/index'
+import { Route as SiteAppKitsSlugRouteImport } from './routes/_site/app-kits/$slug'
 import { Route as SiteBlogIndexRouteImport } from './routes/_site/blog/index'
 import { Route as SiteBlogSlugRouteImport } from './routes/_site/blog/$slug'
 import { Route as SiteCasinoIndexRouteImport } from './routes/_site/casino/index'
@@ -41,12 +41,18 @@ import { Route as SiteDocsOpenuiRouteImport } from './routes/_site/docs/openui'
 import { Route as SiteDocsThemeRouteImport } from './routes/_site/docs/theme'
 import { Route as SiteGuidesIndexRouteImport } from './routes/_site/guides/index'
 import { Route as SiteGuidesSlugRouteImport } from './routes/_site/guides/$slug'
+import { Route as SiteHeroSectionsIndexRouteImport } from './routes/_site/hero-sections/index'
+import { Route as SiteHeroSectionsSlugRouteImport } from './routes/_site/hero-sections/$slug'
 import { Route as SiteMicroInteractionsIndexRouteImport } from './routes/_site/micro-interactions/index'
 import { Route as SiteMicroInteractionsSlugRouteImport } from './routes/_site/micro-interactions/$slug'
 import { Route as SiteReactNativeIndexRouteImport } from './routes/_site/react-native/index'
 import { Route as SiteReactNativeSlugRouteImport } from './routes/_site/react-native/$slug'
+import { Route as SiteSectionsIndexRouteImport } from './routes/_site/sections/index'
+import { Route as SiteSectionsSlugRouteImport } from './routes/_site/sections/$slug'
 import { Route as SiteSoundsIndexRouteImport } from './routes/_site/sounds/index'
 import { Route as SiteSoundsSlugRouteImport } from './routes/_site/sounds/$slug'
+import { Route as SiteTemplatesIndexRouteImport } from './routes/_site/templates/index'
+import { Route as SiteTemplatesSlugRouteImport } from './routes/_site/templates/$slug'
 import { Route as SiteCasinoSlugIndexRouteImport } from './routes/_site/casino/$slug/index'
 import { Route as SiteCasinoSlugVariantRouteImport } from './routes/_site/casino/$slug/$variant'
 import { Route as SiteComponentsCategoryIndexRouteImport } from './routes/_site/components/$category/index'
@@ -92,11 +98,6 @@ const SiteChangelogRoute = SiteChangelogRouteImport.update({
   path: '/changelog',
   getParentRoute: () => SiteRouteRoute,
 } as any)
-const SiteHeroSectionsRoute = SiteHeroSectionsRouteImport.update({
-  id: '/hero-sections',
-  path: '/hero-sections',
-  getParentRoute: () => SiteRouteRoute,
-} as any)
 const SiteIconsRoute = SiteIconsRouteImport.update({
   id: '/icons',
   path: '/icons',
@@ -122,11 +123,6 @@ const SiteSponsorsRoute = SiteSponsorsRouteImport.update({
   path: '/sponsors',
   getParentRoute: () => SiteRouteRoute,
 } as any)
-const SiteTemplatesRoute = SiteTemplatesRouteImport.update({
-  id: '/templates',
-  path: '/templates',
-  getParentRoute: () => SiteRouteRoute,
-} as any)
 const SiteTermsRoute = SiteTermsRouteImport.update({
   id: '/terms',
   path: '/terms',
@@ -145,6 +141,16 @@ const SiteAlternativesIndexRoute = SiteAlternativesIndexRouteImport.update({
 const SiteAlternativesSlugRoute = SiteAlternativesSlugRouteImport.update({
   id: '/alternatives/$slug',
   path: '/alternatives/$slug',
+  getParentRoute: () => SiteRouteRoute,
+} as any)
+const SiteAppKitsIndexRoute = SiteAppKitsIndexRouteImport.update({
+  id: '/app-kits/',
+  path: '/app-kits/',
+  getParentRoute: () => SiteRouteRoute,
+} as any)
+const SiteAppKitsSlugRoute = SiteAppKitsSlugRouteImport.update({
+  id: '/app-kits/$slug',
+  path: '/app-kits/$slug',
   getParentRoute: () => SiteRouteRoute,
 } as any)
 const SiteBlogIndexRoute = SiteBlogIndexRouteImport.update({
@@ -212,6 +218,16 @@ const SiteGuidesSlugRoute = SiteGuidesSlugRouteImport.update({
   path: '/guides/$slug',
   getParentRoute: () => SiteRouteRoute,
 } as any)
+const SiteHeroSectionsIndexRoute = SiteHeroSectionsIndexRouteImport.update({
+  id: '/hero-sections/',
+  path: '/hero-sections/',
+  getParentRoute: () => SiteRouteRoute,
+} as any)
+const SiteHeroSectionsSlugRoute = SiteHeroSectionsSlugRouteImport.update({
+  id: '/hero-sections/$slug',
+  path: '/hero-sections/$slug',
+  getParentRoute: () => SiteRouteRoute,
+} as any)
 const SiteMicroInteractionsIndexRoute =
   SiteMicroInteractionsIndexRouteImport.update({
     id: '/micro-interactions/',
@@ -234,6 +250,16 @@ const SiteReactNativeSlugRoute = SiteReactNativeSlugRouteImport.update({
   path: '/react-native/$slug',
   getParentRoute: () => SiteRouteRoute,
 } as any)
+const SiteSectionsIndexRoute = SiteSectionsIndexRouteImport.update({
+  id: '/sections/',
+  path: '/sections/',
+  getParentRoute: () => SiteRouteRoute,
+} as any)
+const SiteSectionsSlugRoute = SiteSectionsSlugRouteImport.update({
+  id: '/sections/$slug',
+  path: '/sections/$slug',
+  getParentRoute: () => SiteRouteRoute,
+} as any)
 const SiteSoundsIndexRoute = SiteSoundsIndexRouteImport.update({
   id: '/sounds/',
   path: '/sounds/',
@@ -242,6 +268,16 @@ const SiteSoundsIndexRoute = SiteSoundsIndexRouteImport.update({
 const SiteSoundsSlugRoute = SiteSoundsSlugRouteImport.update({
   id: '/sounds/$slug',
   path: '/sounds/$slug',
+  getParentRoute: () => SiteRouteRoute,
+} as any)
+const SiteTemplatesIndexRoute = SiteTemplatesIndexRouteImport.update({
+  id: '/templates/',
+  path: '/templates/',
+  getParentRoute: () => SiteRouteRoute,
+} as any)
+const SiteTemplatesSlugRoute = SiteTemplatesSlugRouteImport.update({
+  id: '/templates/$slug',
+  path: '/templates/$slug',
   getParentRoute: () => SiteRouteRoute,
 } as any)
 const SiteCasinoSlugIndexRoute = SiteCasinoSlugIndexRouteImport.update({
@@ -281,16 +317,15 @@ export interface FileRoutesByFullPath {
   '/admin': typeof SiteAdminRoute
   '/brand': typeof SiteBrandRoute
   '/changelog': typeof SiteChangelogRoute
-  '/hero-sections': typeof SiteHeroSectionsRoute
   '/icons': typeof SiteIconsRoute
   '/playground': typeof SitePlaygroundRoute
   '/privacy': typeof SitePrivacyRoute
   '/refunds': typeof SiteRefundsRoute
   '/sponsors': typeof SiteSponsorsRoute
-  '/templates': typeof SiteTemplatesRoute
   '/terms': typeof SiteTermsRoute
   '/themes': typeof SiteThemesRoute
   '/alternatives/$slug': typeof SiteAlternativesSlugRoute
+  '/app-kits/$slug': typeof SiteAppKitsSlugRoute
   '/blog/$slug': typeof SiteBlogSlugRoute
   '/charts/$slug': typeof SiteChartsSlugRoute
   '/docs/ai-agents': typeof SiteDocsAiAgentsRoute
@@ -299,18 +334,25 @@ export interface FileRoutesByFullPath {
   '/docs/openui': typeof SiteDocsOpenuiRoute
   '/docs/theme': typeof SiteDocsThemeRoute
   '/guides/$slug': typeof SiteGuidesSlugRoute
+  '/hero-sections/$slug': typeof SiteHeroSectionsSlugRoute
   '/micro-interactions/$slug': typeof SiteMicroInteractionsSlugRoute
   '/react-native/$slug': typeof SiteReactNativeSlugRoute
+  '/sections/$slug': typeof SiteSectionsSlugRoute
   '/sounds/$slug': typeof SiteSoundsSlugRoute
+  '/templates/$slug': typeof SiteTemplatesSlugRoute
   '/alternatives/': typeof SiteAlternativesIndexRoute
+  '/app-kits/': typeof SiteAppKitsIndexRoute
   '/blog/': typeof SiteBlogIndexRoute
   '/casino/': typeof SiteCasinoIndexRoute
   '/charts/': typeof SiteChartsIndexRoute
   '/components/': typeof SiteComponentsIndexRoute
   '/guides/': typeof SiteGuidesIndexRoute
+  '/hero-sections/': typeof SiteHeroSectionsIndexRoute
   '/micro-interactions/': typeof SiteMicroInteractionsIndexRoute
   '/react-native/': typeof SiteReactNativeIndexRoute
+  '/sections/': typeof SiteSectionsIndexRoute
   '/sounds/': typeof SiteSoundsIndexRoute
+  '/templates/': typeof SiteTemplatesIndexRoute
   '/casino/$slug/$variant': typeof SiteCasinoSlugVariantRoute
   '/casino/$slug/': typeof SiteCasinoSlugIndexRoute
   '/components/$category/': typeof SiteComponentsCategoryIndexRoute
@@ -324,17 +366,16 @@ export interface FileRoutesByTo {
   '/admin': typeof SiteAdminRoute
   '/brand': typeof SiteBrandRoute
   '/changelog': typeof SiteChangelogRoute
-  '/hero-sections': typeof SiteHeroSectionsRoute
   '/icons': typeof SiteIconsRoute
   '/playground': typeof SitePlaygroundRoute
   '/privacy': typeof SitePrivacyRoute
   '/refunds': typeof SiteRefundsRoute
   '/sponsors': typeof SiteSponsorsRoute
-  '/templates': typeof SiteTemplatesRoute
   '/terms': typeof SiteTermsRoute
   '/themes': typeof SiteThemesRoute
   '/': typeof SiteIndexRoute
   '/alternatives/$slug': typeof SiteAlternativesSlugRoute
+  '/app-kits/$slug': typeof SiteAppKitsSlugRoute
   '/blog/$slug': typeof SiteBlogSlugRoute
   '/charts/$slug': typeof SiteChartsSlugRoute
   '/docs/ai-agents': typeof SiteDocsAiAgentsRoute
@@ -343,18 +384,25 @@ export interface FileRoutesByTo {
   '/docs/openui': typeof SiteDocsOpenuiRoute
   '/docs/theme': typeof SiteDocsThemeRoute
   '/guides/$slug': typeof SiteGuidesSlugRoute
+  '/hero-sections/$slug': typeof SiteHeroSectionsSlugRoute
   '/micro-interactions/$slug': typeof SiteMicroInteractionsSlugRoute
   '/react-native/$slug': typeof SiteReactNativeSlugRoute
+  '/sections/$slug': typeof SiteSectionsSlugRoute
   '/sounds/$slug': typeof SiteSoundsSlugRoute
+  '/templates/$slug': typeof SiteTemplatesSlugRoute
   '/alternatives': typeof SiteAlternativesIndexRoute
+  '/app-kits': typeof SiteAppKitsIndexRoute
   '/blog': typeof SiteBlogIndexRoute
   '/casino': typeof SiteCasinoIndexRoute
   '/charts': typeof SiteChartsIndexRoute
   '/components': typeof SiteComponentsIndexRoute
   '/guides': typeof SiteGuidesIndexRoute
+  '/hero-sections': typeof SiteHeroSectionsIndexRoute
   '/micro-interactions': typeof SiteMicroInteractionsIndexRoute
   '/react-native': typeof SiteReactNativeIndexRoute
+  '/sections': typeof SiteSectionsIndexRoute
   '/sounds': typeof SiteSoundsIndexRoute
+  '/templates': typeof SiteTemplatesIndexRoute
   '/casino/$slug/$variant': typeof SiteCasinoSlugVariantRoute
   '/casino/$slug': typeof SiteCasinoSlugIndexRoute
   '/components/$category': typeof SiteComponentsCategoryIndexRoute
@@ -370,17 +418,16 @@ export interface FileRoutesById {
   '/_site/admin': typeof SiteAdminRoute
   '/_site/brand': typeof SiteBrandRoute
   '/_site/changelog': typeof SiteChangelogRoute
-  '/_site/hero-sections': typeof SiteHeroSectionsRoute
   '/_site/icons': typeof SiteIconsRoute
   '/_site/playground': typeof SitePlaygroundRoute
   '/_site/privacy': typeof SitePrivacyRoute
   '/_site/refunds': typeof SiteRefundsRoute
   '/_site/sponsors': typeof SiteSponsorsRoute
-  '/_site/templates': typeof SiteTemplatesRoute
   '/_site/terms': typeof SiteTermsRoute
   '/_site/themes': typeof SiteThemesRoute
   '/_site/': typeof SiteIndexRoute
   '/_site/alternatives/$slug': typeof SiteAlternativesSlugRoute
+  '/_site/app-kits/$slug': typeof SiteAppKitsSlugRoute
   '/_site/blog/$slug': typeof SiteBlogSlugRoute
   '/_site/charts/$slug': typeof SiteChartsSlugRoute
   '/_site/docs/ai-agents': typeof SiteDocsAiAgentsRoute
@@ -389,18 +436,25 @@ export interface FileRoutesById {
   '/_site/docs/openui': typeof SiteDocsOpenuiRoute
   '/_site/docs/theme': typeof SiteDocsThemeRoute
   '/_site/guides/$slug': typeof SiteGuidesSlugRoute
+  '/_site/hero-sections/$slug': typeof SiteHeroSectionsSlugRoute
   '/_site/micro-interactions/$slug': typeof SiteMicroInteractionsSlugRoute
   '/_site/react-native/$slug': typeof SiteReactNativeSlugRoute
+  '/_site/sections/$slug': typeof SiteSectionsSlugRoute
   '/_site/sounds/$slug': typeof SiteSoundsSlugRoute
+  '/_site/templates/$slug': typeof SiteTemplatesSlugRoute
   '/_site/alternatives/': typeof SiteAlternativesIndexRoute
+  '/_site/app-kits/': typeof SiteAppKitsIndexRoute
   '/_site/blog/': typeof SiteBlogIndexRoute
   '/_site/casino/': typeof SiteCasinoIndexRoute
   '/_site/charts/': typeof SiteChartsIndexRoute
   '/_site/components/': typeof SiteComponentsIndexRoute
   '/_site/guides/': typeof SiteGuidesIndexRoute
+  '/_site/hero-sections/': typeof SiteHeroSectionsIndexRoute
   '/_site/micro-interactions/': typeof SiteMicroInteractionsIndexRoute
   '/_site/react-native/': typeof SiteReactNativeIndexRoute
+  '/_site/sections/': typeof SiteSectionsIndexRoute
   '/_site/sounds/': typeof SiteSoundsIndexRoute
+  '/_site/templates/': typeof SiteTemplatesIndexRoute
   '/_site/casino/$slug/$variant': typeof SiteCasinoSlugVariantRoute
   '/_site/casino/$slug/': typeof SiteCasinoSlugIndexRoute
   '/_site/components/$category/': typeof SiteComponentsCategoryIndexRoute
@@ -417,16 +471,15 @@ export interface FileRouteTypes {
     | '/admin'
     | '/brand'
     | '/changelog'
-    | '/hero-sections'
     | '/icons'
     | '/playground'
     | '/privacy'
     | '/refunds'
     | '/sponsors'
-    | '/templates'
     | '/terms'
     | '/themes'
     | '/alternatives/$slug'
+    | '/app-kits/$slug'
     | '/blog/$slug'
     | '/charts/$slug'
     | '/docs/ai-agents'
@@ -435,18 +488,25 @@ export interface FileRouteTypes {
     | '/docs/openui'
     | '/docs/theme'
     | '/guides/$slug'
+    | '/hero-sections/$slug'
     | '/micro-interactions/$slug'
     | '/react-native/$slug'
+    | '/sections/$slug'
     | '/sounds/$slug'
+    | '/templates/$slug'
     | '/alternatives/'
+    | '/app-kits/'
     | '/blog/'
     | '/casino/'
     | '/charts/'
     | '/components/'
     | '/guides/'
+    | '/hero-sections/'
     | '/micro-interactions/'
     | '/react-native/'
+    | '/sections/'
     | '/sounds/'
+    | '/templates/'
     | '/casino/$slug/$variant'
     | '/casino/$slug/'
     | '/components/$category/'
@@ -460,17 +520,16 @@ export interface FileRouteTypes {
     | '/admin'
     | '/brand'
     | '/changelog'
-    | '/hero-sections'
     | '/icons'
     | '/playground'
     | '/privacy'
     | '/refunds'
     | '/sponsors'
-    | '/templates'
     | '/terms'
     | '/themes'
     | '/'
     | '/alternatives/$slug'
+    | '/app-kits/$slug'
     | '/blog/$slug'
     | '/charts/$slug'
     | '/docs/ai-agents'
@@ -479,18 +538,25 @@ export interface FileRouteTypes {
     | '/docs/openui'
     | '/docs/theme'
     | '/guides/$slug'
+    | '/hero-sections/$slug'
     | '/micro-interactions/$slug'
     | '/react-native/$slug'
+    | '/sections/$slug'
     | '/sounds/$slug'
+    | '/templates/$slug'
     | '/alternatives'
+    | '/app-kits'
     | '/blog'
     | '/casino'
     | '/charts'
     | '/components'
     | '/guides'
+    | '/hero-sections'
     | '/micro-interactions'
     | '/react-native'
+    | '/sections'
     | '/sounds'
+    | '/templates'
     | '/casino/$slug/$variant'
     | '/casino/$slug'
     | '/components/$category'
@@ -505,17 +571,16 @@ export interface FileRouteTypes {
     | '/_site/admin'
     | '/_site/brand'
     | '/_site/changelog'
-    | '/_site/hero-sections'
     | '/_site/icons'
     | '/_site/playground'
     | '/_site/privacy'
     | '/_site/refunds'
     | '/_site/sponsors'
-    | '/_site/templates'
     | '/_site/terms'
     | '/_site/themes'
     | '/_site/'
     | '/_site/alternatives/$slug'
+    | '/_site/app-kits/$slug'
     | '/_site/blog/$slug'
     | '/_site/charts/$slug'
     | '/_site/docs/ai-agents'
@@ -524,18 +589,25 @@ export interface FileRouteTypes {
     | '/_site/docs/openui'
     | '/_site/docs/theme'
     | '/_site/guides/$slug'
+    | '/_site/hero-sections/$slug'
     | '/_site/micro-interactions/$slug'
     | '/_site/react-native/$slug'
+    | '/_site/sections/$slug'
     | '/_site/sounds/$slug'
+    | '/_site/templates/$slug'
     | '/_site/alternatives/'
+    | '/_site/app-kits/'
     | '/_site/blog/'
     | '/_site/casino/'
     | '/_site/charts/'
     | '/_site/components/'
     | '/_site/guides/'
+    | '/_site/hero-sections/'
     | '/_site/micro-interactions/'
     | '/_site/react-native/'
+    | '/_site/sections/'
     | '/_site/sounds/'
+    | '/_site/templates/'
     | '/_site/casino/$slug/$variant'
     | '/_site/casino/$slug/'
     | '/_site/components/$category/'
@@ -605,13 +677,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteChangelogRouteImport
       parentRoute: typeof SiteRouteRoute
     }
-    '/_site/hero-sections': {
-      id: '/_site/hero-sections'
-      path: '/hero-sections'
-      fullPath: '/hero-sections'
-      preLoaderRoute: typeof SiteHeroSectionsRouteImport
-      parentRoute: typeof SiteRouteRoute
-    }
     '/_site/icons': {
       id: '/_site/icons'
       path: '/icons'
@@ -647,13 +712,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteSponsorsRouteImport
       parentRoute: typeof SiteRouteRoute
     }
-    '/_site/templates': {
-      id: '/_site/templates'
-      path: '/templates'
-      fullPath: '/templates'
-      preLoaderRoute: typeof SiteTemplatesRouteImport
-      parentRoute: typeof SiteRouteRoute
-    }
     '/_site/terms': {
       id: '/_site/terms'
       path: '/terms'
@@ -680,6 +738,20 @@ declare module '@tanstack/react-router' {
       path: '/alternatives/$slug'
       fullPath: '/alternatives/$slug'
       preLoaderRoute: typeof SiteAlternativesSlugRouteImport
+      parentRoute: typeof SiteRouteRoute
+    }
+    '/_site/app-kits/': {
+      id: '/_site/app-kits/'
+      path: '/app-kits'
+      fullPath: '/app-kits/'
+      preLoaderRoute: typeof SiteAppKitsIndexRouteImport
+      parentRoute: typeof SiteRouteRoute
+    }
+    '/_site/app-kits/$slug': {
+      id: '/_site/app-kits/$slug'
+      path: '/app-kits/$slug'
+      fullPath: '/app-kits/$slug'
+      preLoaderRoute: typeof SiteAppKitsSlugRouteImport
       parentRoute: typeof SiteRouteRoute
     }
     '/_site/blog/': {
@@ -773,6 +845,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteGuidesSlugRouteImport
       parentRoute: typeof SiteRouteRoute
     }
+    '/_site/hero-sections/': {
+      id: '/_site/hero-sections/'
+      path: '/hero-sections'
+      fullPath: '/hero-sections/'
+      preLoaderRoute: typeof SiteHeroSectionsIndexRouteImport
+      parentRoute: typeof SiteRouteRoute
+    }
+    '/_site/hero-sections/$slug': {
+      id: '/_site/hero-sections/$slug'
+      path: '/hero-sections/$slug'
+      fullPath: '/hero-sections/$slug'
+      preLoaderRoute: typeof SiteHeroSectionsSlugRouteImport
+      parentRoute: typeof SiteRouteRoute
+    }
     '/_site/micro-interactions/': {
       id: '/_site/micro-interactions/'
       path: '/micro-interactions'
@@ -801,6 +887,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SiteReactNativeSlugRouteImport
       parentRoute: typeof SiteRouteRoute
     }
+    '/_site/sections/': {
+      id: '/_site/sections/'
+      path: '/sections'
+      fullPath: '/sections/'
+      preLoaderRoute: typeof SiteSectionsIndexRouteImport
+      parentRoute: typeof SiteRouteRoute
+    }
+    '/_site/sections/$slug': {
+      id: '/_site/sections/$slug'
+      path: '/sections/$slug'
+      fullPath: '/sections/$slug'
+      preLoaderRoute: typeof SiteSectionsSlugRouteImport
+      parentRoute: typeof SiteRouteRoute
+    }
     '/_site/sounds/': {
       id: '/_site/sounds/'
       path: '/sounds'
@@ -813,6 +913,20 @@ declare module '@tanstack/react-router' {
       path: '/sounds/$slug'
       fullPath: '/sounds/$slug'
       preLoaderRoute: typeof SiteSoundsSlugRouteImport
+      parentRoute: typeof SiteRouteRoute
+    }
+    '/_site/templates/': {
+      id: '/_site/templates/'
+      path: '/templates'
+      fullPath: '/templates/'
+      preLoaderRoute: typeof SiteTemplatesIndexRouteImport
+      parentRoute: typeof SiteRouteRoute
+    }
+    '/_site/templates/$slug': {
+      id: '/_site/templates/$slug'
+      path: '/templates/$slug'
+      fullPath: '/templates/$slug'
+      preLoaderRoute: typeof SiteTemplatesSlugRouteImport
       parentRoute: typeof SiteRouteRoute
     }
     '/_site/casino/$slug/': {
@@ -860,17 +974,16 @@ interface SiteRouteRouteChildren {
   SiteAdminRoute: typeof SiteAdminRoute
   SiteBrandRoute: typeof SiteBrandRoute
   SiteChangelogRoute: typeof SiteChangelogRoute
-  SiteHeroSectionsRoute: typeof SiteHeroSectionsRoute
   SiteIconsRoute: typeof SiteIconsRoute
   SitePlaygroundRoute: typeof SitePlaygroundRoute
   SitePrivacyRoute: typeof SitePrivacyRoute
   SiteRefundsRoute: typeof SiteRefundsRoute
   SiteSponsorsRoute: typeof SiteSponsorsRoute
-  SiteTemplatesRoute: typeof SiteTemplatesRoute
   SiteTermsRoute: typeof SiteTermsRoute
   SiteThemesRoute: typeof SiteThemesRoute
   SiteIndexRoute: typeof SiteIndexRoute
   SiteAlternativesSlugRoute: typeof SiteAlternativesSlugRoute
+  SiteAppKitsSlugRoute: typeof SiteAppKitsSlugRoute
   SiteBlogSlugRoute: typeof SiteBlogSlugRoute
   SiteChartsSlugRoute: typeof SiteChartsSlugRoute
   SiteDocsAiAgentsRoute: typeof SiteDocsAiAgentsRoute
@@ -879,18 +992,25 @@ interface SiteRouteRouteChildren {
   SiteDocsOpenuiRoute: typeof SiteDocsOpenuiRoute
   SiteDocsThemeRoute: typeof SiteDocsThemeRoute
   SiteGuidesSlugRoute: typeof SiteGuidesSlugRoute
+  SiteHeroSectionsSlugRoute: typeof SiteHeroSectionsSlugRoute
   SiteMicroInteractionsSlugRoute: typeof SiteMicroInteractionsSlugRoute
   SiteReactNativeSlugRoute: typeof SiteReactNativeSlugRoute
+  SiteSectionsSlugRoute: typeof SiteSectionsSlugRoute
   SiteSoundsSlugRoute: typeof SiteSoundsSlugRoute
+  SiteTemplatesSlugRoute: typeof SiteTemplatesSlugRoute
   SiteAlternativesIndexRoute: typeof SiteAlternativesIndexRoute
+  SiteAppKitsIndexRoute: typeof SiteAppKitsIndexRoute
   SiteBlogIndexRoute: typeof SiteBlogIndexRoute
   SiteCasinoIndexRoute: typeof SiteCasinoIndexRoute
   SiteChartsIndexRoute: typeof SiteChartsIndexRoute
   SiteComponentsIndexRoute: typeof SiteComponentsIndexRoute
   SiteGuidesIndexRoute: typeof SiteGuidesIndexRoute
+  SiteHeroSectionsIndexRoute: typeof SiteHeroSectionsIndexRoute
   SiteMicroInteractionsIndexRoute: typeof SiteMicroInteractionsIndexRoute
   SiteReactNativeIndexRoute: typeof SiteReactNativeIndexRoute
+  SiteSectionsIndexRoute: typeof SiteSectionsIndexRoute
   SiteSoundsIndexRoute: typeof SiteSoundsIndexRoute
+  SiteTemplatesIndexRoute: typeof SiteTemplatesIndexRoute
   SiteCasinoSlugVariantRoute: typeof SiteCasinoSlugVariantRoute
   SiteCasinoSlugIndexRoute: typeof SiteCasinoSlugIndexRoute
   SiteComponentsCategoryIndexRoute: typeof SiteComponentsCategoryIndexRoute
@@ -905,17 +1025,16 @@ const SiteRouteRouteChildren: SiteRouteRouteChildren = {
   SiteAdminRoute: SiteAdminRoute,
   SiteBrandRoute: SiteBrandRoute,
   SiteChangelogRoute: SiteChangelogRoute,
-  SiteHeroSectionsRoute: SiteHeroSectionsRoute,
   SiteIconsRoute: SiteIconsRoute,
   SitePlaygroundRoute: SitePlaygroundRoute,
   SitePrivacyRoute: SitePrivacyRoute,
   SiteRefundsRoute: SiteRefundsRoute,
   SiteSponsorsRoute: SiteSponsorsRoute,
-  SiteTemplatesRoute: SiteTemplatesRoute,
   SiteTermsRoute: SiteTermsRoute,
   SiteThemesRoute: SiteThemesRoute,
   SiteIndexRoute: SiteIndexRoute,
   SiteAlternativesSlugRoute: SiteAlternativesSlugRoute,
+  SiteAppKitsSlugRoute: SiteAppKitsSlugRoute,
   SiteBlogSlugRoute: SiteBlogSlugRoute,
   SiteChartsSlugRoute: SiteChartsSlugRoute,
   SiteDocsAiAgentsRoute: SiteDocsAiAgentsRoute,
@@ -924,18 +1043,25 @@ const SiteRouteRouteChildren: SiteRouteRouteChildren = {
   SiteDocsOpenuiRoute: SiteDocsOpenuiRoute,
   SiteDocsThemeRoute: SiteDocsThemeRoute,
   SiteGuidesSlugRoute: SiteGuidesSlugRoute,
+  SiteHeroSectionsSlugRoute: SiteHeroSectionsSlugRoute,
   SiteMicroInteractionsSlugRoute: SiteMicroInteractionsSlugRoute,
   SiteReactNativeSlugRoute: SiteReactNativeSlugRoute,
+  SiteSectionsSlugRoute: SiteSectionsSlugRoute,
   SiteSoundsSlugRoute: SiteSoundsSlugRoute,
+  SiteTemplatesSlugRoute: SiteTemplatesSlugRoute,
   SiteAlternativesIndexRoute: SiteAlternativesIndexRoute,
+  SiteAppKitsIndexRoute: SiteAppKitsIndexRoute,
   SiteBlogIndexRoute: SiteBlogIndexRoute,
   SiteCasinoIndexRoute: SiteCasinoIndexRoute,
   SiteChartsIndexRoute: SiteChartsIndexRoute,
   SiteComponentsIndexRoute: SiteComponentsIndexRoute,
   SiteGuidesIndexRoute: SiteGuidesIndexRoute,
+  SiteHeroSectionsIndexRoute: SiteHeroSectionsIndexRoute,
   SiteMicroInteractionsIndexRoute: SiteMicroInteractionsIndexRoute,
   SiteReactNativeIndexRoute: SiteReactNativeIndexRoute,
+  SiteSectionsIndexRoute: SiteSectionsIndexRoute,
   SiteSoundsIndexRoute: SiteSoundsIndexRoute,
+  SiteTemplatesIndexRoute: SiteTemplatesIndexRoute,
   SiteCasinoSlugVariantRoute: SiteCasinoSlugVariantRoute,
   SiteCasinoSlugIndexRoute: SiteCasinoSlugIndexRoute,
   SiteComponentsCategoryIndexRoute: SiteComponentsCategoryIndexRoute,

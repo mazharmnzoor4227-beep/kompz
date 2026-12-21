@@ -9,6 +9,8 @@ export type CustomizeValues = {
   radius: number;
   speed: number;
   text: string;
+  density: number;
+  theme: "light" | "dark" | "system";
 };
 
 export const CUSTOMIZE_DEFAULTS: CustomizeValues = {
@@ -17,6 +19,8 @@ export const CUSTOMIZE_DEFAULTS: CustomizeValues = {
   radius: 16,
   speed: 1,
   text: "Kompz",
+  density: 1,
+  theme: "system",
 };
 
 type CustomizeContextValue = {

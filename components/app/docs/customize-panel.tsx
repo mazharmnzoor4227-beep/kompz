@@ -14,6 +14,8 @@ export function Demo() {
       size={${values.size}}
       radius={${values.radius}}
       speed={${values.speed}}
+      density={${values.density}}
+      theme="${values.theme}"
       text="${values.text.replace(/"/g, '\\"')}"
     />
   );
@@ -35,7 +37,7 @@ export function CustomizePanel({
   if (!controls) return null;
   const { values, setValues } = controls;
   const usage = customizedUsage(path, exportName, values);
-  const livePrompt = `${prompt} Colour ${values.color}, size ${values.size}, radius ${values.radius}px, speed ${values.speed}, text "${values.text}".`;
+  const livePrompt = `${prompt} Colour ${values.color}, size ${values.size}, radius ${values.radius}px, density ${values.density}, speed ${values.speed}, theme ${values.theme}, text "${values.text}".`;
 
   return (
     <section className="mt-6 rounded-2xl border border-border bg-card p-4">
@@ -91,6 +93,30 @@ export function CustomizePanel({
             onChange={(event) => setValues({ ...values, speed: Number(event.target.value) })}
             className="w-full min-w-0"
           />
+        </label>
+        <label className="grid gap-1 text-xs text-muted-foreground">
+          {t("customizeDensity")}
+          <input
+            type="range"
+            min={0.8}
+            max={1.4}
+            step={0.05}
+            value={values.density}
+            onChange={(event) => setValues({ ...values, density: Number(event.target.value) })}
+            className="w-full min-w-0"
+          />
+        </label>
+        <label className="grid gap-1 text-xs text-muted-foreground">
+          {t("customizeTheme")}
+          <select
+            value={values.theme}
+            onChange={(event) => setValues({ ...values, theme: event.target.value as "light" | "dark" | "system" })}
+            className="h-9 w-full rounded-lg border border-border bg-background px-2 text-sm text-foreground"
+          >
+            <option value="system">Match site</option>
+            <option value="light">{t("customizeLight")}</option>
+            <option value="dark">{t("customizeDark")}</option>
+          </select>
         </label>
         <label className="grid gap-1 text-xs text-muted-foreground">
           {t("customizeText")}

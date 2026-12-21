@@ -24,6 +24,10 @@ const CONTENT_KEYS = [
   "micro-interactions",
   "sounds",
   "agents",
+  "templates",
+  "hero-sections",
+  "sections",
+  "app-kits",
 ] as const;
 type ContentKey = (typeof CONTENT_KEYS)[number];
 
@@ -159,10 +163,13 @@ export async function loadCategoryPage(input: CategoryPageInput) {
 
 const GRID_CLASS =
   "grid grid-cols-1 gap-4 [grid-auto-rows:17rem] sm:grid-cols-2 2xl:grid-cols-3";
+const TALL_GRID_CLASS =
+  "grid grid-cols-1 gap-4 [grid-auto-rows:22rem] sm:grid-cols-2 2xl:grid-cols-3";
 
 export function CategoryPage({ data }: { data: CategoryPageData }) {
   const t = useTranslations("Docs.category");
   const { slug, contentKey: key, newComponents, components, agentGroups } = data;
+  const grid = ["templates", "hero-sections", "sections", "app-kits"].includes(slug) ? TALL_GRID_CLASS : GRID_CLASS;
 
   // The gallery has its own layout: a narrower centred column with a
   // centred heading and one line under it. No breadcrumb, and no platform
@@ -218,7 +225,7 @@ export function CategoryPage({ data }: { data: CategoryPageData }) {
               return rest.length ? (
                 <section className="scroll-mt-24">
                   <h2 className="font-display text-xs font-medium uppercase text-muted-foreground">{t("new")} ({rest.length})</h2>
-                  <div className={`mt-4 ${GRID_CLASS}`}>
+                  <div className={`mt-4 ${grid}`}>
                     {rest.map((comp) => (
                       <LandingComponentCard key={comp.slug} component={comp} category={slug} />
                     ))}
@@ -236,7 +243,7 @@ export function CategoryPage({ data }: { data: CategoryPageData }) {
                     {group.description}
                   </p>
                 </div>
-                <div className={`mt-5 ${GRID_CLASS}`}>
+                <div className={`mt-5 ${grid}`}>
                   {group.components.map((comp) => (
                     <LandingComponentCard key={comp.slug} component={comp} category={slug} />
                   ))}
@@ -251,7 +258,7 @@ export function CategoryPage({ data }: { data: CategoryPageData }) {
                 <h2 className="font-display text-xs font-medium uppercase text-muted-foreground">
                   {t("new")} ({newComponents.length})
                 </h2>
-                <div className={`mt-4 ${GRID_CLASS}`}>
+                <div className={`mt-4 ${grid}`}>
                   {newComponents.map((comp) => (
                     <LandingComponentCard key={comp.slug} component={comp} category={slug} />
                   ))}
@@ -264,7 +271,7 @@ export function CategoryPage({ data }: { data: CategoryPageData }) {
                 <h2 className="font-display text-xs font-medium uppercase text-muted-foreground">
                   {t(`${key}.allLabel`)} ({components.length})
                 </h2>
-                <div className={`mt-4 ${GRID_CLASS}`}>
+                <div className={`mt-4 ${grid}`}>
                   {components.map((comp) => (
                     <LandingComponentCard key={comp.slug} component={comp} category={slug} />
                   ))}

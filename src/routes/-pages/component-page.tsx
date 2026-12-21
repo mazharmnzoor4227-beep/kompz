@@ -235,6 +235,9 @@ export function ComponentPage({ data }: { data: ComponentPageData }) {
             {data.summary ? (
               <p className="mt-2 max-w-xl text-pretty text-muted-foreground">{data.summary}</p>
             ) : null}
+            {comp.source ? (
+              <p className="mt-2 text-xs text-muted-foreground">Source: {comp.source}</p>
+            ) : null}
             {pageCredit ? (
               <CreditLink credit={pageCredit} className="mt-3" />
             ) : creditGroups.length ? (

@@ -1721,4 +1721,600 @@ export const componentSeo: Record<string, ComponentSeo> = {
     description:
       "An ultra-soft acoustic puff for subtle React hover hints, tooltips and badges, synthesized with Web Audio. No audio file. Install with shadcn.",
   },
+  "tpl-clawora-beauty": {
+    title: "React Clawora Beauty Store",
+    description: "Free Kompz Original React Clawora Beauty Store. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-mens-fashion": {
+    title: "React The Men's Fashion",
+    description: "Free Kompz Original React The Men's Fashion. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-whitening-plus": {
+    title: "React Whitening Plus",
+    description: "Free Kompz Original React Whitening Plus. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-portfolio": {
+    title: "React Portfolio Template",
+    description: "Free Kompz Original React Portfolio Template. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-saas-landing": {
+    title: "React SaaS Landing",
+    description: "Free Kompz Original React SaaS Landing. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-ai-agent-landing": {
+    title: "React AI Agent Landing",
+    description: "Free Kompz Original React AI Agent Landing. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-dashboard-starter": {
+    title: "React Dashboard Starter",
+    description: "Free Kompz Original React Dashboard Starter. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-chat-app": {
+    title: "React Chat App Template",
+    description: "Free Kompz Original React Chat App Template. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-restaurant": {
+    title: "React Restaurant Template",
+    description: "Free Kompz Original React Restaurant Template. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-agency": {
+    title: "React Agency Template",
+    description: "Free Kompz Original React Agency Template. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-gym": {
+    title: "React Gym Template",
+    description: "Free Kompz Original React Gym Template. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-real-estate": {
+    title: "React Real Estate Template",
+    description: "Free Kompz Original React Real Estate Template. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-clothing-store": {
+    title: "React Clothing Store",
+    description: "Free Kompz Original React Clothing Store. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-course-platform": {
+    title: "React Course Platform",
+    description: "Free Kompz Original React Course Platform. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-ai-chat-product": {
+    title: "React AI Chat Product",
+    description: "Free Kompz Original React AI Chat Product. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-photographer": {
+    title: "React Photographer Portfolio",
+    description: "Free Kompz Original React Photographer Portfolio. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-food-delivery": {
+    title: "React Food Delivery",
+    description: "Free Kompz Original React Food Delivery. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-saas-dashboard": {
+    title: "React SaaS Dashboard Pro",
+    description: "Free Kompz Original React SaaS Dashboard Pro. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-fintech-bank": {
+    title: "React Northline Bank",
+    description: "Free Kompz Original React Northline Bank. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-clinic": {
+    title: "React Harbor Clinic",
+    description: "Free Kompz Original React Harbor Clinic. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-hotel": {
+    title: "React Lumen Hotel",
+    description: "Free Kompz Original React Lumen Hotel. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-music-artist": {
+    title: "React Nova Hale",
+    description: "Free Kompz Original React Nova Hale. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-gaming": {
+    title: "React Rift Arena",
+    description: "Free Kompz Original React Rift Arena. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-crypto": {
+    title: "React Aether Chain",
+    description: "Free Kompz Original React Aether Chain. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-mobile-app": {
+    title: "React Pocket Day",
+    description: "Free Kompz Original React Pocket Day. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-newsletter": {
+    title: "React The Margin",
+    description: "Free Kompz Original React The Margin. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-conference": {
+    title: "React Field Notes Conf",
+    description: "Free Kompz Original React Field Notes Conf. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-architecture": {
+    title: "React Atelier North",
+    description: "Free Kompz Original React Atelier North. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-law": {
+    title: "React Hale and Co",
+    description: "Free Kompz Original React Hale and Co. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-charity": {
+    title: "React Open Hands",
+    description: "Free Kompz Original React Open Hands. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-job-board": {
+    title: "React Rolecall",
+    description: "Free Kompz Original React Rolecall. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-marketplace": {
+    title: "React Stall Market",
+    description: "Free Kompz Original React Stall Market. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-podcast": {
+    title: "React Night Signal",
+    description: "Free Kompz Original React Night Signal. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-devtools": {
+    title: "React Forge CLI",
+    description: "Free Kompz Original React Forge CLI. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-security": {
+    title: "React Shieldline",
+    description: "Free Kompz Original React Shieldline. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-logistics": {
+    title: "React Lane Freight",
+    description: "Free Kompz Original React Lane Freight. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-wedding": {
+    title: "React Mira and Joel",
+    description: "Free Kompz Original React Mira and Joel. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-cafe": {
+    title: "React Kettle Room",
+    description: "Free Kompz Original React Kettle Room. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-ai-product": {
+    title: "React Lumen Agents",
+    description: "Free Kompz Original React Lumen Agents. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-ecommerce": {
+    title: "React Field Goods",
+    description: "Free Kompz Original React Field Goods. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-fitness-studio": {
+    title: "React Pulse House",
+    description: "Free Kompz Original React Pulse House. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-course-school": {
+    title: "React North School",
+    description: "Free Kompz Original React North School. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-travel-desk": {
+    title: "React Far Route",
+    description: "Free Kompz Original React Far Route. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-photo-studio": {
+    title: "React Still Room",
+    description: "Free Kompz Original React Still Room. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-fashion-house": {
+    title: "React Line House",
+    description: "Free Kompz Original React Line House. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-admin-cloud": {
+    title: "React Control Deck",
+    description: "Free Kompz Original React Control Deck. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-blog-journal": {
+    title: "React Plain Paper",
+    description: "Free Kompz Original React Plain Paper. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-saas-ops": {
+    title: "React Opslane",
+    description: "Free Kompz Original React Opslane. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-health-app-site": {
+    title: "React Calm Ward",
+    description: "Free Kompz Original React Calm Ward. Live preview, copy-paste source and shadcn install.",
+  },
+  "tpl-music-label": {
+    title: "React Low Tide",
+    description: "Free Kompz Original React Low Tide. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-hero-lumen": {
+    title: "React Arc Lumen Hero",
+    description: "Free Arc UI (MIT) React Arc Lumen Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-hero-relay": {
+    title: "React Arc Relay Hero",
+    description: "Free Arc UI (MIT) React Arc Relay Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-hero-mesh": {
+    title: "React Arc Mesh Hero",
+    description: "Free Arc UI (MIT) React Arc Mesh Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-gradient-mesh": {
+    title: "React Gradient Mesh Hero",
+    description: "Free Kompz Original React Gradient Mesh Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-grid-spotlight": {
+    title: "React Grid Spotlight Hero",
+    description: "Free Kompz Original React Grid Spotlight Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-product-frame": {
+    title: "React Product Frame Hero",
+    description: "Free Kompz Original React Product Frame Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-rotating-words": {
+    title: "React Rotating Words Hero",
+    description: "Free Kompz Original React Rotating Words Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-video-stage": {
+    title: "React Video Stage Hero",
+    description: "Free Kompz Original React Video Stage Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-split-copy": {
+    title: "React Split Copy Hero",
+    description: "Free Kompz Original React Split Copy Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-centred-minimal": {
+    title: "React Centred Minimal Hero",
+    description: "Free Kompz Original React Centred Minimal Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-bento": {
+    title: "React Bento Hero",
+    description: "Free Kompz Original React Bento Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-tilt-card": {
+    title: "React Tilt Card Hero",
+    description: "Free Kompz Original React Tilt Card Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-marquee": {
+    title: "React Marquee Hero",
+    description: "Free Kompz Original React Marquee Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-search": {
+    title: "React Search Hero",
+    description: "Free Kompz Original React Search Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-waitlist": {
+    title: "React Waitlist Hero",
+    description: "Free Kompz Original React Waitlist Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-app-store": {
+    title: "React App Store Hero",
+    description: "Free Kompz Original React App Store Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-dashboard": {
+    title: "React Dashboard Preview Hero",
+    description: "Free Kompz Original React Dashboard Preview Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-testimonial": {
+    title: "React Testimonial Hero",
+    description: "Free Kompz Original React Testimonial Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-pricing": {
+    title: "React Pricing Hero",
+    description: "Free Kompz Original React Pricing Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-countdown": {
+    title: "React Countdown Hero",
+    description: "Free Kompz Original React Countdown Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-voice": {
+    title: "React Voice Wave Hero",
+    description: "Free Kompz Original React Voice Wave Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-terminal": {
+    title: "React Terminal Hero",
+    description: "Free Kompz Original React Terminal Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-orbit": {
+    title: "React Orbit Hero",
+    description: "Free Kompz Original React Orbit Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-stack": {
+    title: "React Card Stack Hero",
+    description: "Free Kompz Original React Card Stack Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-map": {
+    title: "React Map Pins Hero",
+    description: "Free Kompz Original React Map Pins Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-editorial": {
+    title: "React Editorial Hero",
+    description: "Free Kompz Original React Editorial Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-glass": {
+    title: "React Glass Panel Hero",
+    description: "Free Kompz Original React Glass Panel Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "hero-command": {
+    title: "React Command Hero",
+    description: "Free Kompz Original React Command Hero. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-faq-section": {
+    title: "React Arc FAQ Section",
+    description: "Free Arc UI (MIT) React Arc FAQ Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-stats-band": {
+    title: "React Arc Stats Band",
+    description: "Free Arc UI (MIT) React Arc Stats Band. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-changelog-feed": {
+    title: "React Arc Changelog Feed",
+    description: "Free Arc UI (MIT) React Arc Changelog Feed. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-contact-section": {
+    title: "React Arc Contact Section",
+    description: "Free Arc UI (MIT) React Arc Contact Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-blog-grid": {
+    title: "React Arc Blog Grid",
+    description: "Free Arc UI (MIT) React Arc Blog Grid. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-site-header": {
+    title: "React Arc Site Header",
+    description: "Free Arc UI (MIT) React Arc Site Header. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-site-footer": {
+    title: "React Arc Site Footer",
+    description: "Free Arc UI (MIT) React Arc Site Footer. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-cta-section": {
+    title: "React Arc CTA Section",
+    description: "Free Arc UI (MIT) React Arc CTA Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-newsletter-signup": {
+    title: "React Arc Newsletter Signup",
+    description: "Free Arc UI (MIT) React Arc Newsletter Signup. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-sign-in": {
+    title: "React Arc Sign In",
+    description: "Free Arc UI (MIT) React Arc Sign In. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-login-centered": {
+    title: "React Arc Centered Login",
+    description: "Free Arc UI (MIT) React Arc Centered Login. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-plan-comparison": {
+    title: "React Arc Plan Comparison",
+    description: "Free Arc UI (MIT) React Arc Plan Comparison. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-empty-states": {
+    title: "React Arc Empty States",
+    description: "Free Arc UI (MIT) React Arc Empty States. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-page-header": {
+    title: "React Arc Page Header",
+    description: "Free Arc UI (MIT) React Arc Page Header. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-cookie-consent": {
+    title: "React Arc Cookie Consent",
+    description: "Free Arc UI (MIT) React Arc Cookie Consent. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-announcement-bar": {
+    title: "React Arc Announcement Bar",
+    description: "Free Arc UI (MIT) React Arc Announcement Bar. Live preview, copy-paste source and shadcn install.",
+  },
+  "arc-notification-center": {
+    title: "React Arc Notification Center",
+    description: "Free Arc UI (MIT) React Arc Notification Center. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-navbar": {
+    title: "React Site Navbar",
+    description: "Free Kompz Original React Site Navbar. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-mega-menu": {
+    title: "React Mega Menu",
+    description: "Free Kompz Original React Mega Menu. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-feature-bento": {
+    title: "React Feature Bento Grid",
+    description: "Free Kompz Original React Feature Bento Grid. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-pricing-toggle": {
+    title: "React Pricing Toggle Section",
+    description: "Free Kompz Original React Pricing Toggle Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-testimonial-wall": {
+    title: "React Testimonial Wall",
+    description: "Free Kompz Original React Testimonial Wall. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-logo-cloud": {
+    title: "React Logo Cloud",
+    description: "Free Kompz Original React Logo Cloud. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-stats-band": {
+    title: "React Stats Band",
+    description: "Free Kompz Original React Stats Band. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-faq": {
+    title: "React FAQ Accordion",
+    description: "Free Kompz Original React FAQ Accordion. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-cta-band": {
+    title: "React CTA Band",
+    description: "Free Kompz Original React CTA Band. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-footer": {
+    title: "React Site Footer",
+    description: "Free Kompz Original React Site Footer. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-comparison": {
+    title: "React Comparison Table",
+    description: "Free Kompz Original React Comparison Table. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-team": {
+    title: "React Team Section",
+    description: "Free Kompz Original React Team Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-blog-grid": {
+    title: "React Blog Grid",
+    description: "Free Kompz Original React Blog Grid. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-gallery": {
+    title: "React Gallery Section",
+    description: "Free Kompz Original React Gallery Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-contact": {
+    title: "React Contact Form",
+    description: "Free Kompz Original React Contact Form. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-newsletter": {
+    title: "React Newsletter Section",
+    description: "Free Kompz Original React Newsletter Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-waitlist": {
+    title: "React Waitlist Section",
+    description: "Free Kompz Original React Waitlist Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-changelog": {
+    title: "React Changelog Section",
+    description: "Free Kompz Original React Changelog Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-roadmap": {
+    title: "React Roadmap Section",
+    description: "Free Kompz Original React Roadmap Section. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-integrations": {
+    title: "React Integrations Grid",
+    description: "Free Kompz Original React Integrations Grid. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-how-it-works": {
+    title: "React How It Works",
+    description: "Free Kompz Original React How It Works. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-onboarding": {
+    title: "React Onboarding Flow",
+    description: "Free Kompz Original React Onboarding Flow. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-auth-login": {
+    title: "React Login Screen",
+    description: "Free Kompz Original React Login Screen. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-auth-signup": {
+    title: "React Signup Screen",
+    description: "Free Kompz Original React Signup Screen. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-settings": {
+    title: "React Settings Panel",
+    description: "Free Kompz Original React Settings Panel. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-profile": {
+    title: "React Profile Page",
+    description: "Free Kompz Original React Profile Page. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-search-results": {
+    title: "React Search Results",
+    description: "Free Kompz Original React Search Results. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-empty-state": {
+    title: "React Empty State",
+    description: "Free Kompz Original React Empty State. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-404": {
+    title: "React Not Found Page",
+    description: "Free Kompz Original React Not Found Page. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-cookie": {
+    title: "React Cookie Consent",
+    description: "Free Kompz Original React Cookie Consent. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-banner": {
+    title: "React Announcement Banner",
+    description: "Free Kompz Original React Announcement Banner. Live preview, copy-paste source and shadcn install.",
+  },
+  "sec-command": {
+    title: "React Command Results",
+    description: "Free Kompz Original React Command Results. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-chat": {
+    title: "React Chat App",
+    description: "Free Kompz Original React Chat App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-ai-assistant": {
+    title: "React AI Assistant",
+    description: "Free Kompz Original React AI Assistant. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-banking": {
+    title: "React Banking App",
+    description: "Free Kompz Original React Banking App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-food-delivery": {
+    title: "React Food Delivery App",
+    description: "Free Kompz Original React Food Delivery App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-fitness": {
+    title: "React Fitness Tracker",
+    description: "Free Kompz Original React Fitness Tracker. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-music": {
+    title: "React Music Player",
+    description: "Free Kompz Original React Music Player. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-photos": {
+    title: "React Photo Gallery",
+    description: "Free Kompz Original React Photo Gallery. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-social": {
+    title: "React Social Feed",
+    description: "Free Kompz Original React Social Feed. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-shop": {
+    title: "React E-commerce App",
+    description: "Free Kompz Original React E-commerce App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-travel": {
+    title: "React Travel Booking",
+    description: "Free Kompz Original React Travel Booking. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-health": {
+    title: "React Health App",
+    description: "Free Kompz Original React Health App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-finance-dash": {
+    title: "React Finance Dashboard",
+    description: "Free Kompz Original React Finance Dashboard. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-analytics": {
+    title: "React Analytics Dashboard",
+    description: "Free Kompz Original React Analytics Dashboard. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-crm": {
+    title: "React CRM App",
+    description: "Free Kompz Original React CRM App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-projects": {
+    title: "React Project Management",
+    description: "Free Kompz Original React Project Management. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-calendar": {
+    title: "React Calendar App",
+    description: "Free Kompz Original React Calendar App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-mail": {
+    title: "React Mail Client",
+    description: "Free Kompz Original React Mail Client. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-settings": {
+    title: "React Settings App",
+    description: "Free Kompz Original React Settings App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-onboarding": {
+    title: "React Onboarding Screens",
+    description: "Free Kompz Original React Onboarding Screens. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-paywall": {
+    title: "React Paywall Screen",
+    description: "Free Kompz Original React Paywall Screen. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-wallet": {
+    title: "React Wallet App",
+    description: "Free Kompz Original React Wallet App. Live preview, copy-paste source and shadcn install.",
+  },
+  "kit-notes": {
+    title: "React Notes App",
+    description: "Free Kompz Original React Notes App. Live preview, copy-paste source and shadcn install.",
+  },
 };
