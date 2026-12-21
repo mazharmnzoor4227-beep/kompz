@@ -344,18 +344,6 @@ const COMPONENT_DATES = {
   "app-kits/kit-paywall": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
   "app-kits/kit-wallet": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
   "app-kits/kit-notes": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "hero-sections/editorial-split-hero": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "sections/island-navbar": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "sections/spotlight-bento": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "sections/odometer-pricing": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "sections/milestone-timeline": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "blocks/physics-card-deck": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "blocks/magnification-dock": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "blocks/glass-command-palette": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "motion/holographic-foil-card": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "app-kits/detent-sheet": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "app-kits/morph-audio-player": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
-  "app-kits/spring-control-suite": { publishedAt: "2026-12-21", updatedAt: "2026-12-21" },
 } as const;
 
 export type ComponentDates = {

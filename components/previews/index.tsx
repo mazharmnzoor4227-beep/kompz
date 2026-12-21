@@ -1405,42 +1405,6 @@ export const previews: Record<string, ComponentType> = {
   "motion/loader": dynamic(() =>
     import("./motion/loader.preview").then((m) => m.LoaderPreview),
   ),
-  "hero-sections/editorial-split-hero": dynamic(() =>
-    import("./hero-sections/editorial-split-hero.preview").then((m) => m.EditorialSplitHeroPreview),
-  ),
-  "sections/island-navbar": dynamic(() =>
-    import("./sections/island-navbar.preview").then((m) => m.IslandNavbarPreview),
-  ),
-  "sections/spotlight-bento": dynamic(() =>
-    import("./sections/spotlight-bento.preview").then((m) => m.SpotlightBentoPreview),
-  ),
-  "sections/odometer-pricing": dynamic(() =>
-    import("./sections/odometer-pricing.preview").then((m) => m.OdometerPricingPreview),
-  ),
-  "sections/milestone-timeline": dynamic(() =>
-    import("./sections/milestone-timeline.preview").then((m) => m.MilestoneTimelinePreview),
-  ),
-  "blocks/physics-card-deck": dynamic(() =>
-    import("./blocks/physics-card-deck.preview").then((m) => m.PhysicsCardDeckPreview),
-  ),
-  "blocks/magnification-dock": dynamic(() =>
-    import("./blocks/magnification-dock.preview").then((m) => m.MagnificationDockPreview),
-  ),
-  "blocks/glass-command-palette": dynamic(() =>
-    import("./blocks/glass-command-palette.preview").then((m) => m.GlassCommandPalettePreview),
-  ),
-  "motion/holographic-foil-card": dynamic(() =>
-    import("./motion/holographic-foil-card.preview").then((m) => m.HolographicFoilCardPreview),
-  ),
-  "app-kits/detent-sheet": dynamic(() =>
-    import("./app-kits/detent-sheet.preview").then((m) => m.DetentSheetPreview),
-  ),
-  "app-kits/morph-audio-player": dynamic(() =>
-    import("./app-kits/morph-audio-player.preview").then((m) => m.MorphAudioPlayerPreview),
-  ),
-  "app-kits/spring-control-suite": dynamic(() =>
-    import("./app-kits/spring-control-suite.preview").then((m) => m.SpringControlSuitePreview),
-  ),
   "hero-sections/arc-hero-lumen": dynamic(() =>
     import("./hero-sections/arc-hero-lumen.preview").then((m) => m.ArcHeroLumenPreview),
   ),

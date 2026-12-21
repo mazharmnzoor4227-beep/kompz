@@ -139,18 +139,6 @@ The live registry is the source of truth. Use the table below only to resolve co
 | 3D tilt card | `tilt-card` | custom glare math |
 | Tooltip | `tooltip` | `popover` |
 | Switch, checkbox, radio, input | `switch`, `checkbox`, `radio`, `input` | restyled native controls |
-| Floating island navbar | `island-navbar` | `dynamic-island` |
-| Light editorial hero | `editorial-split-hero` | `komp-hero-aurora` |
-| Live spotlight bento | `spotlight-bento` | `komp-feature-bento` |
-| Draggable card deck | `physics-card-deck` | `swipe-deck` |
-| Odometer pricing switcher | `odometer-pricing` | `komp-pricing-toggle` |
-| Magnifying macOS dock | `magnification-dock` | `dock` |
-| Glass command palette | `glass-command-palette` | `command-palette` |
-| Milestone progress timeline | `milestone-timeline` | `timeline` |
-| Holographic foil card | `holographic-foil-card` | `tilt-card` |
-| Detent bottom sheet | `detent-sheet` | `bottom-sheet` |
-| Morphing audio player | `morph-audio-player` | `kit-music` |
-| Spring control suite | `spring-control-suite` | `komp-segmented` |
 
 <!-- picker:end -->
 

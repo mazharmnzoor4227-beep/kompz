@@ -99,18 +99,6 @@ export const agentPicker: PickerRow[] = [
   { ask: "3D tilt card", install: ["tilt-card"], avoid: "custom glare math" },
   { ask: "Tooltip", install: ["tooltip"], avoid: "`popover`" },
   { ask: "Switch, checkbox, radio, input", install: ["switch","checkbox","radio","input"], avoid: "restyled native controls" },
-  { ask: "Floating island navbar", install: ["island-navbar"], avoid: "`dynamic-island`" },
-  { ask: "Light editorial hero", install: ["editorial-split-hero"], avoid: "`komp-hero-aurora`" },
-  { ask: "Live spotlight bento", install: ["spotlight-bento"], avoid: "`komp-feature-bento`" },
-  { ask: "Draggable card deck", install: ["physics-card-deck"], avoid: "`swipe-deck`" },
-  { ask: "Odometer pricing switcher", install: ["odometer-pricing"], avoid: "`komp-pricing-toggle`" },
-  { ask: "Magnifying macOS dock", install: ["magnification-dock"], avoid: "`dock`" },
-  { ask: "Glass command palette", install: ["glass-command-palette"], avoid: "`command-palette`" },
-  { ask: "Milestone progress timeline", install: ["milestone-timeline"], avoid: "`timeline`" },
-  { ask: "Holographic foil card", install: ["holographic-foil-card"], avoid: "`tilt-card`" },
-  { ask: "Detent bottom sheet", install: ["detent-sheet"], avoid: "`bottom-sheet`" },
-  { ask: "Morphing audio player", install: ["morph-audio-player"], avoid: "`kit-music`" },
-  { ask: "Spring control suite", install: ["spring-control-suite"], avoid: "`komp-segmented`" },
 ];
 
 export const PICKER_START = "<!-- picker:start (generated from lib/agent-picker.ts; run bun scripts/sync-skill.ts) -->";

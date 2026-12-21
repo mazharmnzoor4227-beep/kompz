@@ -119,12 +119,17 @@ async function buildRegistry() {
     ...CORS,
     link: '</llms.txt>; rel="describedby"; type="text/plain"',
   });
-  await workerRoute("/r/registry.json", json(await shadcnRegistry()), {
+  const shadcnRegistryJson = json(await shadcnRegistry());
+  await workerRoute("/r/registry.json", shadcnRegistryJson, {
     ...JSON_TYPE,
     ...CACHE,
     ...CORS,
     link: '</r>; rel="alternate"; type="application/json", </llms.txt>; rel="describedby"; type="text/plain"',
   });
+  // Static copy too: the live site is deployed to Cloudflare Pages, which
+  // never runs the Worker, so /r/* must exist as real files there. The
+  // /r/{name}.json shape is public contract (shadcn @kompz namespace).
+  await write("/r/registry.json", shadcnRegistryJson);
 
   for (const target of allRegistryTargets()) {
     const { slug, categorySlug, pageSlug } = target;
@@ -170,16 +175,20 @@ async function buildRegistry() {
     link: '</r/registry.json>; rel="collection"; type="application/json"',
   });
   await write(`/${THEME_SLUG}.json`, themeItem);
+  await write(`/r/${THEME_SLUG}.json`, themeItem);
 
   for (const target of allShadcnTargets()) {
     const item = await buildShadcnItem(target.categorySlug, target.slug);
     if (!item) continue;
-    await workerRoute(`/r/${target.slug}.json`, json(item), {
+    const itemJson = json(item);
+    await workerRoute(`/r/${target.slug}.json`, itemJson, {
       ...JSON_TYPE,
       ...CACHE,
       ...CORS,
       link: '</r/registry.json>; rel="collection"; type="application/json"',
     });
+    // Full item (with file contents) as a static file for Pages deploys.
+    await write(`/r/${target.slug}.json`, itemJson);
     // shadcn directory items at /{slug}.json: same item without file contents.
     const directoryItem = await buildShadcnItem(target.categorySlug, target.slug, {
       includeContent: false,
