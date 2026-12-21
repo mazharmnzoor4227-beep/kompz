@@ -5,6 +5,7 @@ import { ArrowRight, Smartphone } from "lucide-react";
 import { useFormatter, useTranslations } from "use-intl";
 import { JsonLd, type JsonLdSchema } from "@/components/app/analytics/json-ld";
 import { ComponentGuide } from "@/components/app/docs/component-guide";
+import { CopyButton } from "@/components/app/docs/copy-button";
 import { CopyPage } from "@/components/app/docs/copy-page";
 import { AnchorHeading } from "@/components/app/docs/heading-anchor";
 import { InstallBlock } from "@/components/app/docs/install-block";
@@ -246,6 +247,10 @@ export function ComponentPage({ data }: { data: ComponentPageData }) {
               markdownPath={`${componentPath(catSlug, comp.slug)}.md`}
               componentName={data.englishName}
             />
+            <CopyButton
+              label={t("copyPrompt")}
+              text={`Build a React ${comp.name} like the Kompz ${comp.name} preview. Include the live interaction, both themes, and reduced motion.`}
+            />
             {/* Hidden on phones, as Copy Page is; the pager at the foot of
                 the page covers them. */}
             <PagePagerButtons category={catSlug} slug={comp.slug} className="hidden sm:flex" />
@@ -275,7 +280,15 @@ export function ComponentPage({ data }: { data: ComponentPageData }) {
           ))}
         </div>
       ) : data.main ? (
-        <DefaultTabs category={catSlug} slug={comp.slug} {...data.main} />
+        <DefaultTabs
+          category={catSlug}
+          slug={comp.slug}
+          original={comp.source === "Kompz Original"}
+          exportName={comp.slug.split("-").map((part) => part[0]!.toUpperCase() + part.slice(1)).join("")}
+          prompt={`Build a premium React ${comp.name} like the Kompz Original.`}
+          path={comp.file.replace(/\.tsx$/, "")}
+          {...data.main}
+        />
       ) : null}
 
       {!data.hasVariantInstallCommands ? (

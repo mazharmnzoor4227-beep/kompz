@@ -59,20 +59,24 @@ export function LandingShowcase({ phones }: { phones: NativePhone[] }) {
     <div className="relative">
       {/* Left-aligned on the wall's container, so the hero and the wall
           share one left edge. The headline and the pitch split the row. */}
-      <section className="mx-auto max-w-6xl px-4 pt-14 sm:pt-20">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-end lg:gap-10">
+      <section className="relative mx-auto max-w-6xl overflow-hidden px-4 pt-16 sm:pt-24">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-8 top-8 h-40 rounded-full bg-foreground/[0.03] blur-3xl"
+        />
+        <div className="relative grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,22rem)] lg:items-end lg:gap-12">
           <div className="min-w-0">
             <HeroEyebrow count={WEB_COUNT} nativeCount={NATIVE_COUNT} />
-            <h1 className="mt-4 max-w-2xl text-balance text-[2.25rem] font-medium leading-[1.08] tracking-tight sm:text-5xl">
+            <h1 className="mt-5 max-w-2xl text-balance text-[2.35rem] font-medium leading-[1.06] tracking-tight sm:text-[3.25rem]">
               {t("hero.headline")}
             </h1>
-            <nav aria-label={t("hero.categoriesLabel")} className="mt-5">
-              <ul className="flex flex-wrap gap-1">
+            <nav aria-label={t("hero.categoriesLabel")} className="mt-6">
+              <ul className="flex flex-wrap gap-1.5">
                 {HERO_CATEGORIES.map(({ slug, icon: Icon }) => (
                   <li key={slug}>
                     <Link
                       href={categoryPath(slug)}
-                      className="inline-flex items-center gap-1.5 rounded-full border border-border px-2 py-1 text-xs text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-border px-2.5 py-1 text-xs text-muted-foreground transition-colors hover:text-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
                     >
                       <Icon aria-hidden="true" className="size-3.5" />
                       {findCategory(slug)?.name}
@@ -84,16 +88,16 @@ export function LandingShowcase({ phones }: { phones: NativePhone[] }) {
           </div>
 
           <div className="min-w-0">
-            <p className="text-pretty text-sm leading-6 text-muted-foreground">
+            <p className="text-pretty text-sm leading-6 text-muted-foreground sm:text-[15px]">
               {t("hero.subtitle")}
             </p>
-            <div className="mt-5 flex flex-wrap items-center gap-2">
+            <div className="mt-6 flex flex-wrap items-center gap-2">
               <LandingButton href="/components/motion">
                 {t("hero.browseComponents")}
                 <ArrowRight aria-hidden="true" />
               </LandingButton>
             </div>
-            <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
               <span>{t("home.worksWith")}</span>
               <ul className="flex flex-wrap items-center gap-x-4 gap-y-2">
                 {WORKS_WITH.map(({ name, icon: Icon, className }) => (

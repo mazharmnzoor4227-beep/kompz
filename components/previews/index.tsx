@@ -15,6 +15,162 @@ function dynamic(load: () => Promise<ComponentType>): ComponentType {
 }
 
 export const previews: Record<string, ComponentType> = {
+  "agents/komp-prompt-composer": dynamic(() =>
+    import("./agents/komp-prompt-composer.preview").then((m) => m.KompPromptComposerPreview),
+  ),
+  "agents/komp-run-timeline": dynamic(() =>
+    import("./agents/komp-run-timeline.preview").then((m) => m.KompRunTimelinePreview),
+  ),
+  "agents/komp-model-picker": dynamic(() =>
+    import("./agents/komp-model-picker.preview").then((m) => m.KompModelPickerPreview),
+  ),
+  "agents/komp-handoff-card": dynamic(() =>
+    import("./agents/komp-handoff-card.preview").then((m) => m.KompHandoffCardPreview),
+  ),
+  "blocks/komp-pricing-toggle": dynamic(() =>
+    import("./blocks/komp-pricing-toggle.preview").then((m) => m.KompPricingTogglePreview),
+  ),
+  "blocks/komp-feature-bento": dynamic(() =>
+    import("./blocks/komp-feature-bento.preview").then((m) => m.KompFeatureBentoPreview),
+  ),
+  "blocks/komp-waitlist-form": dynamic(() =>
+    import("./blocks/komp-waitlist-form.preview").then((m) => m.KompWaitlistFormPreview),
+  ),
+  "motion/komp-spotlight-search": dynamic(() =>
+    import("./motion/komp-spotlight-search.preview").then((m) => m.KompSpotlightSearchPreview),
+  ),
+  "motion/komp-segmented": dynamic(() =>
+    import("./motion/komp-segmented.preview").then((m) => m.KompSegmentedPreview),
+  ),
+  "micro-interactions/komp-heart-burst": dynamic(() =>
+    import("./micro-interactions/komp-heart-burst.preview").then((m) => m.KompHeartBurstPreview),
+  ),
+  "blocks/komp-hero-aurora": dynamic(() =>
+    import("./blocks/komp-hero-aurora.preview").then((m) => m.KompHeroAuroraPreview),
+  ),
+  "blocks/komp-hero-stats": dynamic(() =>
+    import("./blocks/komp-hero-stats.preview").then((m) => m.KompHeroStatsPreview),
+  ),
+  "charts/evil-area-chart": dynamic(() =>
+    import("./charts/evil-area-chart.preview").then((m) => m.EvilAreaChartPreview),
+  ),
+  "charts/evil-radar-chart": dynamic(() =>
+    import("./charts/evil-radar-chart.preview").then((m) => m.EvilRadarChartPreview),
+  ),
+  "charts/evil-heatmap-chart": dynamic(() =>
+    import("./charts/evil-heatmap-chart.preview").then((m) => m.EvilHeatmapChartPreview),
+  ),
+  "charts/evil-radial-chart": dynamic(() =>
+    import("./charts/evil-radial-chart.preview").then((m) => m.EvilRadialChartPreview),
+  ),
+  "charts/arc-waffle-chart": dynamic(() =>
+    import("./charts/arc-waffle-chart.preview").then((m) => m.ArcWaffleChartPreview),
+  ),
+  "charts/arc-ridgeline": dynamic(() =>
+    import("./charts/arc-ridgeline.preview").then((m) => m.ArcRidgelinePreview),
+  ),
+  "charts/arc-brush-chart": dynamic(() =>
+    import("./charts/arc-brush-chart.preview").then((m) => m.ArcBrushChartPreview),
+  ),
+  "charts/arc-streamgraph": dynamic(() =>
+    import("./charts/arc-streamgraph.preview").then((m) => m.ArcStreamgraphPreview),
+  ),
+  "charts/arc-slope-chart": dynamic(() =>
+    import("./charts/arc-slope-chart.preview").then((m) => m.ArcSlopeChartPreview),
+  ),
+  "motion/arc-signature-pad": dynamic(() =>
+    import("./motion/arc-signature-pad.preview").then((m) => m.ArcSignaturePadPreview),
+  ),
+  "motion/arc-expanding-search": dynamic(() =>
+    import("./motion/arc-expanding-search.preview").then((m) => m.ArcExpandingSearchPreview),
+  ),
+  "motion/arc-countdown": dynamic(() =>
+    import("./motion/arc-countdown.preview").then((m) => m.ArcCountdownPreview),
+  ),
+  "motion/arc-slot-text": dynamic(() =>
+    import("./motion/arc-slot-text.preview").then((m) => m.ArcSlotTextPreview),
+  ),
+  "motion/arc-ruler-slider": dynamic(() =>
+    import("./motion/arc-ruler-slider.preview").then((m) => m.ArcRulerSliderPreview),
+  ),
+  "motion/arc-json-viewer": dynamic(() =>
+    import("./motion/arc-json-viewer.preview").then((m) => m.ArcJsonViewerPreview),
+  ),
+  "motion/arc-text-shimmer": dynamic(() =>
+    import("./motion/arc-text-shimmer.preview").then((m) => m.ArcTextShimmerPreview),
+  ),
+  "motion/arc-in-view-title": dynamic(() =>
+    import("./motion/arc-in-view-title.preview").then((m) => m.ArcInViewTitlePreview),
+  ),
+  "motion/arc-reorderable-list": dynamic(() =>
+    import("./motion/arc-reorderable-list.preview").then((m) => m.ArcReorderableListPreview),
+  ),
+  "blocks/arc-billing-toggle": dynamic(() =>
+    import("./blocks/arc-billing-toggle.preview").then((m) => m.ArcBillingTogglePreview),
+  ),
+  "micro-interactions/arc-icon-morph": dynamic(() =>
+    import("./micro-interactions/arc-icon-morph.preview").then((m) => m.ArcIconMorphPreview),
+  ),
+  "micro-interactions/arc-swipe-actions": dynamic(() =>
+    import("./micro-interactions/arc-swipe-actions.preview").then((m) => m.ArcSwipeActionsPreview),
+  ),
+  "micro-interactions/arc-confirm-morph": dynamic(() =>
+    import("./micro-interactions/arc-confirm-morph.preview").then((m) => m.ArcConfirmMorphPreview),
+  ),
+  "agents/arc-usage-meter": dynamic(() =>
+    import("./agents/arc-usage-meter.preview").then((m) => m.ArcUsageMeterPreview),
+  ),
+  "blocks/arc-metric-card": dynamic(() =>
+    import("./blocks/arc-metric-card.preview").then((m) => m.ArcMetricCardPreview),
+  ),
+  "blocks/arc-onboarding-checklist": dynamic(() =>
+    import("./blocks/arc-onboarding-checklist.preview").then((m) => m.ArcOnboardingChecklistPreview),
+  ),
+  "blocks/arc-comparison-table": dynamic(() =>
+    import("./blocks/arc-comparison-table.preview").then((m) => m.ArcComparisonTablePreview),
+  ),
+  "agents/bencho-generate": dynamic(() =>
+    import("./agents/bencho-generate.preview").then((m) => m.BenchoGeneratePreview),
+  ),
+  "motion/bencho-ascii-wake": dynamic(() =>
+    import("./motion/bencho-ascii-wake.preview").then((m) => m.BenchoAsciiWakePreview),
+  ),
+  "micro-interactions/bencho-slide-confirm": dynamic(() =>
+    import("./micro-interactions/bencho-slide-confirm.preview").then((m) => m.BenchoSlideConfirmPreview),
+  ),
+  "charts/bencho-stacked-bars": dynamic(() =>
+    import("./charts/bencho-stacked-bars.preview").then((m) => m.BenchoStackedBarsPreview),
+  ),
+  "motion/bencho-heat-word": dynamic(() =>
+    import("./motion/bencho-heat-word.preview").then((m) => m.BenchoHeatWordPreview),
+  ),
+  "blocks/bencho-step-player": dynamic(() =>
+    import("./blocks/bencho-step-player.preview").then((m) => m.BenchoStepPlayerPreview),
+  ),
+  "motion/bencho-time-scrubber": dynamic(() =>
+    import("./motion/bencho-time-scrubber.preview").then((m) => m.BenchoTimeScrubberPreview),
+  ),
+  "blocks/bencho-todo-tower": dynamic(() =>
+    import("./blocks/bencho-todo-tower.preview").then((m) => m.BenchoTodoTowerPreview),
+  ),
+  "motion/bencho-magnet-select": dynamic(() =>
+    import("./motion/bencho-magnet-select.preview").then((m) => m.BenchoMagnetSelectPreview),
+  ),
+  "agents/bencho-action-node": dynamic(() =>
+    import("./agents/bencho-action-node.preview").then((m) => m.BenchoActionNodePreview),
+  ),
+  "blocks/bencho-asset-swap": dynamic(() =>
+    import("./blocks/bencho-asset-swap.preview").then((m) => m.BenchoAssetSwapPreview),
+  ),
+  "blocks/bencho-card-swap": dynamic(() =>
+    import("./blocks/bencho-card-swap.preview").then((m) => m.BenchoCardSwapPreview),
+  ),
+  "charts/bencho-budget-donut": dynamic(() =>
+    import("./charts/bencho-budget-donut.preview").then((m) => m.BenchoBudgetDonutPreview),
+  ),
+  "motion/bencho-image-accordion": dynamic(() =>
+    import("./motion/bencho-image-accordion.preview").then((m) => m.BenchoImageAccordionPreview),
+  ),
   "motion/date-picker": dynamic(() =>
     import("./motion/date-picker.preview").then((m) => m.DatePickerPreview),
   ),

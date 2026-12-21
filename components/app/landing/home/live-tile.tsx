@@ -23,7 +23,7 @@ export function LiveTile({ tile }: { tile: WallTile }) {
   return (
     <article
       ref={ref}
-      className="group/tile relative flex h-full min-h-0 flex-col overflow-hidden rounded-2xl bg-card"
+      className="group/tile relative flex h-full min-h-0 flex-col overflow-hidden rounded-2xl border border-border bg-background"
     >
       {inView && Preview ? (
         <PreviewFit

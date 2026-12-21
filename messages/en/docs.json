@@ -108,7 +108,14 @@
     "contributedBy": "Contributed by",
     "includesDesignsBy": "Includes designs by",
     "opensInNewTab": "(opens in a new tab)",
-    "alsoOnNative": "Also on React Native."
+    "alsoOnNative": "Also on React Native.",
+    "customize": "Customize",
+    "customizeColor": "Colour",
+    "customizeSize": "Size",
+    "customizeRadius": "Radius",
+    "customizeSpeed": "Speed",
+    "customizeText": "Text",
+    "copyPrompt": "Copy prompt"
   },
   "install": {
     "cli": "CLI",

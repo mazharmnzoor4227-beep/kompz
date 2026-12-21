@@ -1,6 +1,8 @@
 import { useTranslations } from "use-intl";
+import { CustomizePanel } from "@/components/app/docs/customize-panel";
 import { PreviewCard } from "@/components/app/docs/preview-card";
 import { getPreview } from "@/components/previews";
+import { CustomizeProvider } from "@/lib/customize";
 import type { SourceView } from "./types";
 
 export function DefaultTabs({
@@ -8,13 +10,21 @@ export function DefaultTabs({
   slug,
   usage,
   bundle,
+  original,
+  exportName,
+  prompt,
+  path,
 }: SourceView & {
   category: string;
   slug: string;
+  original?: boolean;
+  exportName?: string;
+  prompt?: string;
+  path?: string;
 }) {
   const t = useTranslations("Docs.component");
   const Preview = getPreview(category, slug);
-  return (
+  const body = (
     <section id="preview" className="mt-12 scroll-mt-24">
       <h2 className="sr-only">{t("preview")}</h2>
       <PreviewCard
@@ -24,6 +34,10 @@ export function DefaultTabs({
         usage={usage}
         bundle={bundle}
       />
+      {original && exportName && prompt && path ? (
+        <CustomizePanel path={path} exportName={exportName} prompt={prompt} />
+      ) : null}
     </section>
   );
+  return original ? <CustomizeProvider>{body}</CustomizeProvider> : body;
 }

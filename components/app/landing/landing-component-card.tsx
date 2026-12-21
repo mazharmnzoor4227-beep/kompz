@@ -77,7 +77,7 @@ export function LandingComponentCard({
         aria-label={t("view", { name: title })}
         className="absolute inset-0 z-20 rounded-3xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
       />
-      <div className="relative flex h-full flex-col overflow-hidden rounded-3xl bg-card contain-[paint]">
+      <div className="relative flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-background contain-[paint]">
         {shouldRenderPreview ? (
           <PreviewFit hover={hover} maxScale={feature ? 1 : 0.82}>
             {Preview ? <Preview /> : null}
